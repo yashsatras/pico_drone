@@ -1,0 +1,1 @@
+/home/rostheboss/pico_ws/build/whycode_interfaces/rosidl_generator_rs/whycode_interfaces/rust/src/srv.rs

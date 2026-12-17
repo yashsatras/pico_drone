@@ -1,0 +1,1 @@
+/home/rostheboss/pico_ws/build/rotors_swift_gazebo/ament_cmake_environment_hooks/local_setup.bash

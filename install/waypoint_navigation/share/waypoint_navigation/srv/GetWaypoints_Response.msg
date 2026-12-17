@@ -1,0 +1,1 @@
+/home/rostheboss/pico_ws/build/waypoint_navigation/rosidl_cmake/srv/GetWaypoints_Response.msg

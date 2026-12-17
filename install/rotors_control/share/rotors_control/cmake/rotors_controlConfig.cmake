@@ -1,0 +1,1 @@
+/home/rostheboss/pico_ws/build/rotors_control/ament_cmake_core/rotors_controlConfig.cmake

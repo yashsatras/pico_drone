@@ -1,0 +1,1 @@
+/home/rostheboss/pico_ws/build/waypoint_navigation/ament_cmake_core/waypoint_navigationConfig.cmake

@@ -1,0 +1,1 @@
+/home/rostheboss/pico_ws/build/waypoint_navigation/rosidl_generator_cpp/waypoint_navigation/srv/get_stable_route.hpp

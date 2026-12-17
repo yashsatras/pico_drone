@@ -1,0 +1,258 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						2
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-7f95c8afc7e787da3618.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						17,
+						18
+					]
+				},
+				{
+					"build" : "swift_msgs__py",
+					"jsonFile" : "directory-swift_msgs__py-5887e114be7769a9d7ea.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/rostheboss/pico_ws/build/swift_msgs/swift_msgs__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				},
+				{
+					"build" : "swift_msgs__rs",
+					"jsonFile" : "directory-swift_msgs__rs-550429562fe79b285a7f.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/rostheboss/pico_ws/build/swift_msgs/swift_msgs__rs",
+					"targetIndexes" : 
+					[
+						16
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1,
+						2
+					],
+					"name" : "swift_msgs",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_swift_msgs_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_swift_msgs_egg-93681e09c090d4c7312e.json",
+					"name" : "ament_cmake_python_build_swift_msgs_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_symlink_swift_msgs::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_symlink_swift_msgs-1c1692fb2c4d71845dfd.json",
+					"name" : "ament_cmake_python_symlink_swift_msgs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "swift_msgs::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-swift_msgs-818fa0a6d6e430320cf6.json",
+					"name" : "swift_msgs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "swift_msgs__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-swift_msgs__cpp-f67597aa2b1389e2c89c.json",
+					"name" : "swift_msgs__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "swift_msgs__py::@8f178e56f46040e17f64",
+					"jsonFile" : "target-swift_msgs__py-e4e82023d9b822db0955.json",
+					"name" : "swift_msgs__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "swift_msgs__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-swift_msgs__rosidl_generator_c-149fc85367bd01ec0803.json",
+					"name" : "swift_msgs__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "swift_msgs__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-swift_msgs__rosidl_generator_py-69741937fd9615c7e454.json",
+					"name" : "swift_msgs__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "swift_msgs__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-swift_msgs__rosidl_typesupport_c-bf3189db12da04078c85.json",
+					"name" : "swift_msgs__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "swift_msgs__rosidl_typesupport_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-swift_msgs__rosidl_typesupport_c__pyext-2e5852ff9c392bf0a9aa.json",
+					"name" : "swift_msgs__rosidl_typesupport_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "swift_msgs__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-swift_msgs__rosidl_typesupport_cpp-3ecb8ecd0233ab9e65a4.json",
+					"name" : "swift_msgs__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "swift_msgs__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-swift_msgs__rosidl_typesupport_fastrtps_c-d4e44c0dc8f2a8a6491c.json",
+					"name" : "swift_msgs__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "swift_msgs__rosidl_typesupport_fastrtps_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-swift_msgs__rosidl_typesupport_fastrtps_c__pyext-eacf1dae3f47079a3369.json",
+					"name" : "swift_msgs__rosidl_typesupport_fastrtps_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "swift_msgs__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-swift_msgs__rosidl_typesupport_fastrtps_cpp-2f36514547049c1123e2.json",
+					"name" : "swift_msgs__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "swift_msgs__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-swift_msgs__rosidl_typesupport_introspection_c-77d3b22fd9074aee888a.json",
+					"name" : "swift_msgs__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "swift_msgs__rosidl_typesupport_introspection_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-swift_msgs__rosidl_typesupport_introspection_c__pyext-6776a6f38a53ea1cee03.json",
+					"name" : "swift_msgs__rosidl_typesupport_introspection_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "swift_msgs__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-swift_msgs__rosidl_typesupport_introspection_cpp-152fdd4504141a5971b6.json",
+					"name" : "swift_msgs__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "swift_msgs__rs::@986dcc670cef6d5b9171",
+					"jsonFile" : "target-swift_msgs__rs-c2d3609b2792a2deb2d3.json",
+					"name" : "swift_msgs__rs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "swift_msgs_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-swift_msgs_uninstall-62d40cd7e95bcbe0b69c.json",
+					"name" : "swift_msgs_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-1cf11dec04c4ca1c5912.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/rostheboss/pico_ws/build/swift_msgs",
+		"source" : "/home/rostheboss/pico_ws/src/rotors_simulator/swift_msgs"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

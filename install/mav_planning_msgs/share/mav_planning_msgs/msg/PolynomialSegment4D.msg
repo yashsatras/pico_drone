@@ -1,0 +1,1 @@
+/home/rostheboss/pico_ws/src/mav_comm/mav_planning_msgs/msg/PolynomialSegment4D.msg

@@ -1,0 +1,209 @@
+[0.021s] Invoking command in '/home/rostheboss/pico_ws/build/swift_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/rostheboss/pico_ws/src/rotors_simulator/swift_msgs -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rostheboss/pico_ws/install/swift_msgs
+[0.095s] -- The C compiler identification is GNU 11.4.0
+[0.154s] -- The CXX compiler identification is GNU 11.4.0
+[0.163s] -- Detecting C compiler ABI info
+[0.256s] -- Detecting C compiler ABI info - done
+[0.264s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.264s] -- Detecting C compile features
+[0.265s] -- Detecting C compile features - done
+[0.268s] -- Detecting CXX compiler ABI info
+[0.360s] -- Detecting CXX compiler ABI info - done
+[0.366s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.367s] -- Detecting CXX compile features
+[0.367s] -- Detecting CXX compile features - done
+[0.370s] -- Found ament_cmake: 1.3.15 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.775s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.839s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.864s] -- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[0.869s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.877s] -- Found rosidl_adapter: 3.1.10 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.942s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.273s] -- Found ament_cmake_ros: 0.10.1 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[1.465s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.712s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.733s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[1.735s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[1.762s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[1.762s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[1.762s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[1.762s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[1.781s] -- Found PythonExtra: .so  
+[1.897s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.942s] -- Added test 'lint_cmake' to check CMake code style
+[1.946s] -- Added test 'xmllint' to check XML markup files
+[1.948s] -- Configuring done
+[1.981s] -- Generating done
+[1.998s] -- Build files have been written to: /home/rostheboss/pico_ws/build/swift_msgs
+[2.018s] Invoked command in '/home/rostheboss/pico_ws/build/swift_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/rostheboss/pico_ws/src/rotors_simulator/swift_msgs -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rostheboss/pico_ws/install/swift_msgs
+[2.018s] Invoking command in '/home/rostheboss/pico_ws/build/swift_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rostheboss/pico_ws/build/swift_msgs -- -j6 -l6
+[2.399s] [  3%] [34m[1mGenerating C code for ROS interfaces[0m
+[2.400s] [  6%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[2.400s] [  9%] [34m[1mGenerating Rust code for ROS interfaces[0m
+[2.400s] [  9%] Built target ament_cmake_python_symlink_swift_msgs
+[2.858s] [ 12%] [32mBuilding C object CMakeFiles/swift_msgs__rosidl_generator_c.dir/rosidl_generator_c/swift_msgs/msg/detail/swift_msgs__functions.c.o[0m
+[2.884s] [ 12%] Built target swift_msgs__cpp
+[2.902s] [ 15%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[2.925s] [ 18%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[2.941s] [ 21%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[3.004s] running egg_info
+[3.106s] [ 25%] [32m[1mLinking C shared library libswift_msgs__rosidl_generator_c.so[0m
+[3.124s] creating swift_msgs.egg-info
+[3.125s] writing swift_msgs.egg-info/PKG-INFO
+[3.125s] writing dependency_links to swift_msgs.egg-info/dependency_links.txt
+[3.132s] writing top-level names to swift_msgs.egg-info/top_level.txt
+[3.132s] writing manifest file 'swift_msgs.egg-info/SOURCES.txt'
+[3.209s] [ 25%] Built target swift_msgs__rs
+[3.256s] [ 25%] Built target swift_msgs__rosidl_generator_c
+[3.278s] [ 28%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[3.289s] [ 31%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[3.427s] reading manifest file 'swift_msgs.egg-info/SOURCES.txt'
+[3.427s] writing manifest file 'swift_msgs.egg-info/SOURCES.txt'
+[3.596s] [ 34%] [32mBuilding CXX object CMakeFiles/swift_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/swift_msgs/msg/detail/swift_msgs__type_support.cpp.o[0m
+[3.598s] [ 34%] Built target ament_cmake_python_build_swift_msgs_egg
+[3.659s] [ 37%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[4.133s] [ 40%] [32mBuilding CXX object CMakeFiles/swift_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/swift_msgs/msg/swift_msgs__type_support.cpp.o[0m
+[4.168s] [ 43%] [32mBuilding CXX object CMakeFiles/swift_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/swift_msgs/msg/detail/dds_fastrtps/swift_msgs__type_support.cpp.o[0m
+[4.432s] [ 46%] [32mBuilding C object CMakeFiles/swift_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/swift_msgs/msg/detail/swift_msgs__type_support.c.o[0m
+[4.577s] [ 50%] [32m[1mLinking C shared library libswift_msgs__rosidl_typesupport_introspection_c.so[0m
+[4.785s] [ 50%] Built target swift_msgs__rosidl_typesupport_introspection_c
+[4.879s] [ 53%] [32mBuilding CXX object CMakeFiles/swift_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/swift_msgs/msg/detail/swift_msgs__type_support_c.cpp.o[0m
+[4.926s] [ 56%] [32m[1mLinking CXX shared library libswift_msgs__rosidl_typesupport_introspection_cpp.so[0m
+[5.169s] [ 56%] Built target swift_msgs__rosidl_typesupport_introspection_cpp
+[5.229s] [ 59%] [32mBuilding CXX object CMakeFiles/swift_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/swift_msgs/msg/swift_msgs__type_support.cpp.o[0m
+[5.414s] [ 62%] [32m[1mLinking CXX shared library libswift_msgs__rosidl_typesupport_c.so[0m
+[5.415s] [ 65%] [32m[1mLinking CXX shared library libswift_msgs__rosidl_typesupport_cpp.so[0m
+[5.438s] [ 68%] [32m[1mLinking CXX shared library libswift_msgs__rosidl_typesupport_fastrtps_c.so[0m
+[5.525s] [ 68%] Built target swift_msgs__rosidl_typesupport_cpp
+[5.552s] [ 68%] Built target swift_msgs__rosidl_typesupport_c
+[5.720s] [ 68%] Built target swift_msgs__rosidl_typesupport_fastrtps_c
+[5.933s] [ 71%] [32m[1mLinking CXX shared library libswift_msgs__rosidl_typesupport_fastrtps_cpp.so[0m
+[6.289s] [ 71%] Built target swift_msgs__rosidl_typesupport_fastrtps_cpp
+[6.349s] [ 71%] Built target swift_msgs
+[6.399s] [ 75%] [34m[1mGenerating Python code for ROS interfaces[0m
+[7.012s] [ 75%] Built target swift_msgs__py
+[7.070s] [ 78%] [32mBuilding C object CMakeFiles/swift_msgs__rosidl_generator_py.dir/rosidl_generator_py/swift_msgs/msg/_swift_msgs_s.c.o[0m
+[7.325s] [ 81%] [32m[1mLinking C shared library rosidl_generator_py/swift_msgs/libswift_msgs__rosidl_generator_py.so[0m
+[7.435s] [ 81%] Built target swift_msgs__rosidl_generator_py
+[7.480s] [ 84%] [32mBuilding C object CMakeFiles/swift_msgs__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/swift_msgs/_swift_msgs_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[7.481s] [ 87%] [32mBuilding C object CMakeFiles/swift_msgs__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/swift_msgs/_swift_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[7.487s] [ 90%] [32mBuilding C object CMakeFiles/swift_msgs__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/swift_msgs/_swift_msgs_s.ep.rosidl_typesupport_c.c.o[0m
+[7.697s] [ 93%] [32m[1mLinking C shared library rosidl_generator_py/swift_msgs/swift_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[7.717s] [ 96%] [32m[1mLinking C shared library rosidl_generator_py/swift_msgs/swift_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[7.774s] [100%] [32m[1mLinking C shared library rosidl_generator_py/swift_msgs/swift_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[7.785s] [100%] Built target swift_msgs__rosidl_typesupport_c__pyext
+[7.786s] [100%] Built target swift_msgs__rosidl_typesupport_fastrtps_c__pyext
+[7.880s] [100%] Built target swift_msgs__rosidl_typesupport_introspection_c__pyext
+[7.908s] Invoked command in '/home/rostheboss/pico_ws/build/swift_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rostheboss/pico_ws/build/swift_msgs -- -j6 -l6
+[7.908s] Invoking command in '/home/rostheboss/pico_ws/build/swift_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/rostheboss/pico_ws/build/swift_msgs
+[8.334s] -- Install configuration: ""
+[8.334s] -- Execute custom install script
+[8.334s] -- Symlinking: /home/rostheboss/pico_ws/install/swift_msgs/share/ament_index/resource_index/rosidl_interfaces/swift_msgs
+[8.334s] -- Symlinking: /home/rostheboss/pico_ws/install/swift_msgs/include/swift_msgs/swift_msgs/msg/detail/swift_msgs__functions.h
+[8.334s] -- Symlinking: /home/rostheboss/pico_ws/install/swift_msgs/include/swift_msgs/swift_msgs/msg/detail/swift_msgs__struct.h
+[8.334s] -- Symlinking: /home/rostheboss/pico_ws/install/swift_msgs/include/swift_msgs/swift_msgs/msg/detail/swift_msgs__type_support.h
+[8.334s] -- Symlinking: /home/rostheboss/pico_ws/install/swift_msgs/include/swift_msgs/swift_msgs/msg/rosidl_generator_c__visibility_control.h
+[8.334s] -- Symlinking: /home/rostheboss/pico_ws/install/swift_msgs/include/swift_msgs/swift_msgs/msg/swift_msgs.h
+[8.334s] -- Symlinking: /home/rostheboss/pico_ws/install/swift_msgs/share/swift_msgs/environment/library_path.sh
+[8.334s] -- Symlinking: /home/rostheboss/pico_ws/install/swift_msgs/share/swift_msgs/environment/library_path.dsv
+[8.334s] -- Symlinking: /home/rostheboss/pico_ws/install/swift_msgs/include/swift_msgs/swift_msgs/msg/detail/swift_msgs__rosidl_typesupport_fastrtps_c.h
+[8.334s] -- Symlinking: /home/rostheboss/pico_ws/install/swift_msgs/include/swift_msgs/swift_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[8.334s] -- Symlinking: /home/rostheboss/pico_ws/install/swift_msgs/include/swift_msgs/swift_msgs/msg/detail/swift_msgs__rosidl_typesupport_introspection_c.h
+[8.334s] -- Symlinking: /home/rostheboss/pico_ws/install/swift_msgs/include/swift_msgs/swift_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[8.334s] -- Symlinking: /home/rostheboss/pico_ws/install/swift_msgs/include/swift_msgs/swift_msgs/msg/detail/swift_msgs__builder.hpp
+[8.334s] -- Symlinking: /home/rostheboss/pico_ws/install/swift_msgs/include/swift_msgs/swift_msgs/msg/detail/swift_msgs__struct.hpp
+[8.334s] -- Symlinking: /home/rostheboss/pico_ws/install/swift_msgs/include/swift_msgs/swift_msgs/msg/detail/swift_msgs__traits.hpp
+[8.334s] -- Symlinking: /home/rostheboss/pico_ws/install/swift_msgs/include/swift_msgs/swift_msgs/msg/detail/swift_msgs__type_support.hpp
+[8.335s] -- Symlinking: /home/rostheboss/pico_ws/install/swift_msgs/include/swift_msgs/swift_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[8.343s] -- Symlinking: /home/rostheboss/pico_ws/install/swift_msgs/include/swift_msgs/swift_msgs/msg/swift_msgs.hpp
+[8.363s] -- Symlinking: /home/rostheboss/pico_ws/install/swift_msgs/include/swift_msgs/swift_msgs/msg/detail/swift_msgs__rosidl_typesupport_fastrtps_cpp.hpp
+[8.395s] -- Symlinking: /home/rostheboss/pico_ws/install/swift_msgs/include/swift_msgs/swift_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[8.435s] -- Symlinking: /home/rostheboss/pico_ws/install/swift_msgs/include/swift_msgs/swift_msgs/msg/detail/swift_msgs__rosidl_typesupport_introspection_cpp.hpp
+[8.458s] -- Symlinking: /home/rostheboss/pico_ws/install/swift_msgs/share/swift_msgs/environment/pythonpath.sh
+[8.476s] -- Symlinking: /home/rostheboss/pico_ws/install/swift_msgs/share/swift_msgs/environment/pythonpath.dsv
+[8.498s] -- Symlinking: /home/rostheboss/pico_ws/install/swift_msgs/local/lib/python3.10/dist-packages/swift_msgs-0.0.0-py3.10.egg-info/PKG-INFO
+[8.523s] -- Symlinking: /home/rostheboss/pico_ws/install/swift_msgs/local/lib/python3.10/dist-packages/swift_msgs-0.0.0-py3.10.egg-info/SOURCES.txt
+[8.552s] -- Symlinking: /home/rostheboss/pico_ws/install/swift_msgs/local/lib/python3.10/dist-packages/swift_msgs-0.0.0-py3.10.egg-info/dependency_links.txt
+[8.573s] -- Symlinking: /home/rostheboss/pico_ws/install/swift_msgs/local/lib/python3.10/dist-packages/swift_msgs-0.0.0-py3.10.egg-info/top_level.txt
+[8.603s] -- Symlinking: /home/rostheboss/pico_ws/install/swift_msgs/local/lib/python3.10/dist-packages/swift_msgs/__init__.py
+[8.630s] -- Symlinking: /home/rostheboss/pico_ws/install/swift_msgs/local/lib/python3.10/dist-packages/swift_msgs/_swift_msgs_s.ep.rosidl_typesupport_c.c
+[8.646s] -- Symlinking: /home/rostheboss/pico_ws/install/swift_msgs/local/lib/python3.10/dist-packages/swift_msgs/_swift_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[8.663s] -- Symlinking: /home/rostheboss/pico_ws/install/swift_msgs/local/lib/python3.10/dist-packages/swift_msgs/_swift_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[8.701s] -- Symlinking: /home/rostheboss/pico_ws/install/swift_msgs/local/lib/python3.10/dist-packages/swift_msgs/libswift_msgs__rosidl_generator_py.so
+[8.730s] -- Symlinking: /home/rostheboss/pico_ws/install/swift_msgs/local/lib/python3.10/dist-packages/swift_msgs/msg/__init__.py
+[8.759s] -- Symlinking: /home/rostheboss/pico_ws/install/swift_msgs/local/lib/python3.10/dist-packages/swift_msgs/msg/_swift_msgs.py
+[8.784s] -- Symlinking: /home/rostheboss/pico_ws/install/swift_msgs/local/lib/python3.10/dist-packages/swift_msgs/msg/_swift_msgs_s.c
+[8.812s] -- Symlinking: /home/rostheboss/pico_ws/install/swift_msgs/local/lib/python3.10/dist-packages/swift_msgs/swift_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[8.830s] -- Symlinking: /home/rostheboss/pico_ws/install/swift_msgs/local/lib/python3.10/dist-packages/swift_msgs/swift_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[8.854s] -- Symlinking: /home/rostheboss/pico_ws/install/swift_msgs/local/lib/python3.10/dist-packages/swift_msgs/swift_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[8.878s] -- Up-to-date symlink: /home/rostheboss/pico_ws/install/swift_msgs/local/lib/python3.10/dist-packages/swift_msgs/swift_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[8.878s] -- Up-to-date symlink: /home/rostheboss/pico_ws/install/swift_msgs/local/lib/python3.10/dist-packages/swift_msgs/swift_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[8.878s] -- Up-to-date symlink: /home/rostheboss/pico_ws/install/swift_msgs/local/lib/python3.10/dist-packages/swift_msgs/swift_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[8.883s] -- Symlinking: /home/rostheboss/pico_ws/install/swift_msgs/share/swift_msgs/rust/Cargo.toml
+[8.907s] -- Symlinking: /home/rostheboss/pico_ws/install/swift_msgs/share/swift_msgs/rust/build.rs
+[8.917s] -- Symlinking: /home/rostheboss/pico_ws/install/swift_msgs/share/swift_msgs/rust/src/lib.rs
+[8.937s] -- Symlinking: /home/rostheboss/pico_ws/install/swift_msgs/share/swift_msgs/rust/src/msg.rs
+[8.961s] -- Symlinking: /home/rostheboss/pico_ws/install/swift_msgs/share/swift_msgs/rust/src/msg/rmw.rs
+[8.984s] -- Symlinking: /home/rostheboss/pico_ws/install/swift_msgs/share/swift_msgs/msg/SwiftMsgs.idl
+[9.012s] -- Symlinking: /home/rostheboss/pico_ws/install/swift_msgs/share/swift_msgs/msg/SwiftMsgs.msg
+[9.043s] -- Symlinking: /home/rostheboss/pico_ws/install/swift_msgs/share/ament_index/resource_index/package_run_dependencies/swift_msgs
+[9.071s] -- Symlinking: /home/rostheboss/pico_ws/install/swift_msgs/share/ament_index/resource_index/parent_prefix_path/swift_msgs
+[9.107s] -- Symlinking: /home/rostheboss/pico_ws/install/swift_msgs/share/swift_msgs/environment/ament_prefix_path.sh
+[9.135s] -- Symlinking: /home/rostheboss/pico_ws/install/swift_msgs/share/swift_msgs/environment/ament_prefix_path.dsv
+[9.163s] -- Symlinking: /home/rostheboss/pico_ws/install/swift_msgs/share/swift_msgs/environment/path.sh
+[9.190s] -- Symlinking: /home/rostheboss/pico_ws/install/swift_msgs/share/swift_msgs/environment/path.dsv
+[9.223s] -- Symlinking: /home/rostheboss/pico_ws/install/swift_msgs/share/swift_msgs/local_setup.bash
+[9.254s] -- Symlinking: /home/rostheboss/pico_ws/install/swift_msgs/share/swift_msgs/local_setup.sh
+[9.279s] -- Symlinking: /home/rostheboss/pico_ws/install/swift_msgs/share/swift_msgs/local_setup.zsh
+[9.300s] -- Symlinking: /home/rostheboss/pico_ws/install/swift_msgs/share/swift_msgs/local_setup.dsv
+[9.318s] -- Symlinking: /home/rostheboss/pico_ws/install/swift_msgs/share/swift_msgs/package.dsv
+[9.338s] -- Symlinking: /home/rostheboss/pico_ws/install/swift_msgs/share/ament_index/resource_index/packages/swift_msgs
+[9.373s] -- Symlinking: /home/rostheboss/pico_ws/install/swift_msgs/share/swift_msgs/cmake/rosidl_cmake-extras.cmake
+[9.403s] -- Symlinking: /home/rostheboss/pico_ws/install/swift_msgs/share/swift_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[9.420s] -- Symlinking: /home/rostheboss/pico_ws/install/swift_msgs/share/swift_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[9.448s] -- Symlinking: /home/rostheboss/pico_ws/install/swift_msgs/share/swift_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[9.485s] -- Symlinking: /home/rostheboss/pico_ws/install/swift_msgs/share/swift_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[9.515s] -- Symlinking: /home/rostheboss/pico_ws/install/swift_msgs/share/swift_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[9.539s] -- Symlinking: /home/rostheboss/pico_ws/install/swift_msgs/share/swift_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[9.559s] -- Symlinking: /home/rostheboss/pico_ws/install/swift_msgs/share/swift_msgs/cmake/rosidl_cmake_aggregate_target-extras.cmake
+[9.582s] -- Symlinking: /home/rostheboss/pico_ws/install/swift_msgs/share/swift_msgs/cmake/swift_msgsConfig.cmake
+[9.597s] -- Symlinking: /home/rostheboss/pico_ws/install/swift_msgs/share/swift_msgs/cmake/swift_msgsConfig-version.cmake
+[9.625s] -- Symlinking: /home/rostheboss/pico_ws/install/swift_msgs/share/swift_msgs/package.xml
+[9.640s] -- Installing: /home/rostheboss/pico_ws/install/swift_msgs/lib/libswift_msgs__rosidl_generator_c.so
+[9.640s] -- Set runtime path of "/home/rostheboss/pico_ws/install/swift_msgs/lib/libswift_msgs__rosidl_generator_c.so" to ""
+[9.640s] -- Installing: /home/rostheboss/pico_ws/install/swift_msgs/lib/libswift_msgs__rosidl_typesupport_fastrtps_c.so
+[9.640s] -- Set runtime path of "/home/rostheboss/pico_ws/install/swift_msgs/lib/libswift_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+[9.640s] -- Installing: /home/rostheboss/pico_ws/install/swift_msgs/lib/libswift_msgs__rosidl_typesupport_introspection_c.so
+[9.640s] -- Set runtime path of "/home/rostheboss/pico_ws/install/swift_msgs/lib/libswift_msgs__rosidl_typesupport_introspection_c.so" to ""
+[9.640s] -- Installing: /home/rostheboss/pico_ws/install/swift_msgs/lib/libswift_msgs__rosidl_typesupport_c.so
+[9.640s] -- Set runtime path of "/home/rostheboss/pico_ws/install/swift_msgs/lib/libswift_msgs__rosidl_typesupport_c.so" to ""
+[9.640s] -- Installing: /home/rostheboss/pico_ws/install/swift_msgs/lib/libswift_msgs__rosidl_typesupport_fastrtps_cpp.so
+[9.640s] -- Set runtime path of "/home/rostheboss/pico_ws/install/swift_msgs/lib/libswift_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+[9.640s] -- Installing: /home/rostheboss/pico_ws/install/swift_msgs/lib/libswift_msgs__rosidl_typesupport_introspection_cpp.so
+[9.643s] -- Set runtime path of "/home/rostheboss/pico_ws/install/swift_msgs/lib/libswift_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+[9.643s] -- Installing: /home/rostheboss/pico_ws/install/swift_msgs/lib/libswift_msgs__rosidl_typesupport_cpp.so
+[9.647s] -- Set runtime path of "/home/rostheboss/pico_ws/install/swift_msgs/lib/libswift_msgs__rosidl_typesupport_cpp.so" to ""
+[9.767s] Listing '/home/rostheboss/pico_ws/install/swift_msgs/local/lib/python3.10/dist-packages/swift_msgs'...
+[9.767s] Compiling '/home/rostheboss/pico_ws/install/swift_msgs/local/lib/python3.10/dist-packages/swift_msgs/__init__.py'...
+[9.767s] Listing '/home/rostheboss/pico_ws/install/swift_msgs/local/lib/python3.10/dist-packages/swift_msgs/msg'...
+[9.767s] Compiling '/home/rostheboss/pico_ws/install/swift_msgs/local/lib/python3.10/dist-packages/swift_msgs/msg/__init__.py'...
+[9.767s] Compiling '/home/rostheboss/pico_ws/install/swift_msgs/local/lib/python3.10/dist-packages/swift_msgs/msg/_swift_msgs.py'...
+[9.791s] -- Installing: /home/rostheboss/pico_ws/install/swift_msgs/lib/libswift_msgs__rosidl_generator_py.so
+[9.791s] -- Set runtime path of "/home/rostheboss/pico_ws/install/swift_msgs/lib/libswift_msgs__rosidl_generator_py.so" to ""
+[9.791s] -- Installing: /home/rostheboss/pico_ws/install/swift_msgs/share/swift_msgs/cmake/export_swift_msgs__rosidl_generator_cExport.cmake
+[9.791s] -- Installing: /home/rostheboss/pico_ws/install/swift_msgs/share/swift_msgs/cmake/export_swift_msgs__rosidl_generator_cExport-noconfig.cmake
+[9.791s] -- Installing: /home/rostheboss/pico_ws/install/swift_msgs/share/swift_msgs/cmake/export_swift_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[9.791s] -- Installing: /home/rostheboss/pico_ws/install/swift_msgs/share/swift_msgs/cmake/export_swift_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[9.791s] -- Installing: /home/rostheboss/pico_ws/install/swift_msgs/share/swift_msgs/cmake/swift_msgs__rosidl_typesupport_introspection_cExport.cmake
+[9.792s] -- Installing: /home/rostheboss/pico_ws/install/swift_msgs/share/swift_msgs/cmake/swift_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[9.792s] -- Installing: /home/rostheboss/pico_ws/install/swift_msgs/share/swift_msgs/cmake/swift_msgs__rosidl_typesupport_cExport.cmake
+[9.792s] -- Installing: /home/rostheboss/pico_ws/install/swift_msgs/share/swift_msgs/cmake/swift_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[9.792s] -- Installing: /home/rostheboss/pico_ws/install/swift_msgs/share/swift_msgs/cmake/export_swift_msgs__rosidl_generator_cppExport.cmake
+[9.792s] -- Installing: /home/rostheboss/pico_ws/install/swift_msgs/share/swift_msgs/cmake/export_swift_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[9.792s] -- Installing: /home/rostheboss/pico_ws/install/swift_msgs/share/swift_msgs/cmake/export_swift_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[9.793s] -- Installing: /home/rostheboss/pico_ws/install/swift_msgs/share/swift_msgs/cmake/swift_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[9.793s] -- Installing: /home/rostheboss/pico_ws/install/swift_msgs/share/swift_msgs/cmake/swift_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[9.803s] -- Installing: /home/rostheboss/pico_ws/install/swift_msgs/share/swift_msgs/cmake/swift_msgs__rosidl_typesupport_cppExport.cmake
+[9.803s] -- Installing: /home/rostheboss/pico_ws/install/swift_msgs/share/swift_msgs/cmake/swift_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[9.803s] -- Installing: /home/rostheboss/pico_ws/install/swift_msgs/share/swift_msgs/cmake/export_swift_msgs__rosidl_generator_pyExport.cmake
+[9.803s] -- Installing: /home/rostheboss/pico_ws/install/swift_msgs/share/swift_msgs/cmake/export_swift_msgs__rosidl_generator_pyExport-noconfig.cmake
+[9.816s] Invoked command in '/home/rostheboss/pico_ws/build/swift_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/rostheboss/pico_ws/build/swift_msgs

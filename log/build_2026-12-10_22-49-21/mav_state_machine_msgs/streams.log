@@ -1,0 +1,165 @@
+[0.056s] Invoking command in '/home/rostheboss/pico_ws/build/mav_state_machine_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/rostheboss/pico_ws/src/mav_comm/mav_state_machine_msgs -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rostheboss/pico_ws/install/mav_state_machine_msgs
+[1.800s] -- The C compiler identification is GNU 11.4.0
+[1.800s] -- The CXX compiler identification is GNU 11.4.0
+[1.800s] -- Detecting C compiler ABI info
+[1.800s] -- Detecting C compiler ABI info - done
+[1.800s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.800s] -- Detecting C compile features
+[1.800s] -- Detecting C compile features - done
+[1.800s] -- Detecting CXX compiler ABI info
+[1.800s] -- Detecting CXX compiler ABI info - done
+[1.800s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.800s] -- Detecting CXX compile features
+[1.800s] -- Detecting CXX compile features - done
+[1.800s] -- Found ament_cmake: 1.3.15 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.800s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.800s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.800s] -- Found std_msgs: 4.9.2 (/opt/ros/humble/share/std_msgs/cmake)
+[1.800s] -- Found rosidl_generator_c: 3.1.10 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.800s] -- Found rosidl_adapter: 3.1.10 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.800s] -- Found rosidl_generator_cpp: 3.1.10 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.801s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.801s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.801s] -- Found ament_cmake_ros: 0.10.1 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[1.801s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.838s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.857s] -- Configuring done
+[1.884s] -- Generating done
+[1.892s] -- Build files have been written to: /home/rostheboss/pico_ws/build/mav_state_machine_msgs
+[1.907s] Invoked command in '/home/rostheboss/pico_ws/build/mav_state_machine_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/rostheboss/pico_ws/src/mav_comm/mav_state_machine_msgs -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rostheboss/pico_ws/install/mav_state_machine_msgs
+[1.908s] Invoking command in '/home/rostheboss/pico_ws/build/mav_state_machine_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rostheboss/pico_ws/build/mav_state_machine_msgs -- -j6 -l6
+[2.013s] [  3%] [34m[1mGenerating C code for ROS interfaces[0m
+[2.013s] [  6%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[2.425s] [  6%] Built target mav_state_machine_msgs__cpp
+[2.442s] [ 13%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[2.443s] [ 13%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[2.460s] [ 17%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[3.415s] [ 20%] [32mBuilding C object CMakeFiles/mav_state_machine_msgs__rosidl_generator_c.dir/rosidl_generator_c/mav_state_machine_msgs/msg/detail/start_stop_task__functions.c.o[0m
+[3.420s] [ 24%] [32mBuilding C object CMakeFiles/mav_state_machine_msgs__rosidl_generator_c.dir/rosidl_generator_c/mav_state_machine_msgs/srv/detail/run_task_service__functions.c.o[0m
+[3.420s] [ 27%] [32mBuilding CXX object CMakeFiles/mav_state_machine_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/mav_state_machine_msgs/msg/detail/start_stop_task__type_support.cpp.o[0m
+[3.455s] [ 31%] [32mBuilding CXX object CMakeFiles/mav_state_machine_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/mav_state_machine_msgs/srv/detail/run_task_service__type_support.cpp.o[0m
+[3.687s] [ 34%] [32m[1mLinking C shared library libmav_state_machine_msgs__rosidl_generator_c.so[0m
+[3.823s] [ 37%] [32mBuilding CXX object CMakeFiles/mav_state_machine_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/mav_state_machine_msgs/msg/start_stop_task__type_support.cpp.o[0m
+[3.868s] [ 41%] [32mBuilding CXX object CMakeFiles/mav_state_machine_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/mav_state_machine_msgs/srv/run_task_service__type_support.cpp.o[0m
+[3.906s] [ 41%] Built target mav_state_machine_msgs__rosidl_generator_c
+[3.929s] [ 44%] [32mBuilding CXX object CMakeFiles/mav_state_machine_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/mav_state_machine_msgs/msg/detail/dds_fastrtps/start_stop_task__type_support.cpp.o[0m
+[3.969s] [ 48%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[4.865s] [ 51%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[5.134s] [ 55%] [32mBuilding CXX object CMakeFiles/mav_state_machine_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/mav_state_machine_msgs/srv/detail/dds_fastrtps/run_task_service__type_support.cpp.o[0m
+[5.296s] [ 58%] [32m[1mLinking CXX shared library libmav_state_machine_msgs__rosidl_typesupport_cpp.so[0m
+[5.392s] [ 62%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[5.478s] [ 65%] [32m[1mLinking CXX shared library libmav_state_machine_msgs__rosidl_typesupport_introspection_cpp.so[0m
+[5.508s] [ 65%] Built target mav_state_machine_msgs__rosidl_typesupport_cpp
+[5.557s] [ 68%] [32mBuilding CXX object CMakeFiles/mav_state_machine_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/mav_state_machine_msgs/msg/start_stop_task__type_support.cpp.o[0m
+[5.563s] [ 72%] [32mBuilding CXX object CMakeFiles/mav_state_machine_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/mav_state_machine_msgs/srv/run_task_service__type_support.cpp.o[0m
+[5.671s] [ 75%] [32m[1mLinking CXX shared library libmav_state_machine_msgs__rosidl_typesupport_c.so[0m
+[5.685s] [ 75%] Built target mav_state_machine_msgs__rosidl_typesupport_introspection_cpp
+[5.790s] [ 75%] Built target mav_state_machine_msgs__rosidl_typesupport_c
+[5.931s] [ 79%] [32mBuilding CXX object CMakeFiles/mav_state_machine_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/mav_state_machine_msgs/msg/detail/start_stop_task__type_support_c.cpp.o[0m
+[5.957s] [ 82%] [32mBuilding CXX object CMakeFiles/mav_state_machine_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/mav_state_machine_msgs/srv/detail/run_task_service__type_support_c.cpp.o[0m
+[6.121s] [ 86%] [32mBuilding C object CMakeFiles/mav_state_machine_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/mav_state_machine_msgs/msg/detail/start_stop_task__type_support.c.o[0m
+[6.135s] [ 89%] [32mBuilding C object CMakeFiles/mav_state_machine_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/mav_state_machine_msgs/srv/detail/run_task_service__type_support.c.o[0m
+[6.257s] [ 93%] [32m[1mLinking C shared library libmav_state_machine_msgs__rosidl_typesupport_introspection_c.so[0m
+[6.328s] [ 93%] Built target mav_state_machine_msgs__rosidl_typesupport_introspection_c
+[6.829s] [ 96%] [32m[1mLinking CXX shared library libmav_state_machine_msgs__rosidl_typesupport_fastrtps_cpp.so[0m
+[7.037s] [100%] [32m[1mLinking CXX shared library libmav_state_machine_msgs__rosidl_typesupport_fastrtps_c.so[0m
+[7.059s] [100%] Built target mav_state_machine_msgs__rosidl_typesupport_fastrtps_cpp
+[7.348s] [100%] Built target mav_state_machine_msgs__rosidl_typesupport_fastrtps_c
+[7.405s] [100%] Built target mav_state_machine_msgs
+[7.433s] Invoked command in '/home/rostheboss/pico_ws/build/mav_state_machine_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rostheboss/pico_ws/build/mav_state_machine_msgs -- -j6 -l6
+[7.457s] Invoking command in '/home/rostheboss/pico_ws/build/mav_state_machine_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/rostheboss/pico_ws/build/mav_state_machine_msgs
+[7.899s] -- Install configuration: ""
+[7.899s] -- Execute custom install script
+[7.899s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/share/ament_index/resource_index/rosidl_interfaces/mav_state_machine_msgs
+[7.899s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/include/mav_state_machine_msgs/mav_state_machine_msgs/msg/detail/start_stop_task__functions.h
+[7.899s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/include/mav_state_machine_msgs/mav_state_machine_msgs/msg/detail/start_stop_task__struct.h
+[7.899s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/include/mav_state_machine_msgs/mav_state_machine_msgs/msg/detail/start_stop_task__type_support.h
+[7.899s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/include/mav_state_machine_msgs/mav_state_machine_msgs/msg/rosidl_generator_c__visibility_control.h
+[7.899s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/include/mav_state_machine_msgs/mav_state_machine_msgs/msg/start_stop_task.h
+[7.899s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/include/mav_state_machine_msgs/mav_state_machine_msgs/srv/detail/run_task_service__functions.h
+[7.899s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/include/mav_state_machine_msgs/mav_state_machine_msgs/srv/detail/run_task_service__struct.h
+[7.899s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/include/mav_state_machine_msgs/mav_state_machine_msgs/srv/detail/run_task_service__type_support.h
+[7.899s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/include/mav_state_machine_msgs/mav_state_machine_msgs/srv/run_task_service.h
+[7.899s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/share/mav_state_machine_msgs/environment/library_path.sh
+[7.899s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/share/mav_state_machine_msgs/environment/library_path.dsv
+[7.899s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/include/mav_state_machine_msgs/mav_state_machine_msgs/msg/detail/start_stop_task__rosidl_typesupport_fastrtps_c.h
+[7.899s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/include/mav_state_machine_msgs/mav_state_machine_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[7.900s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/include/mav_state_machine_msgs/mav_state_machine_msgs/srv/detail/run_task_service__rosidl_typesupport_fastrtps_c.h
+[7.900s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/include/mav_state_machine_msgs/mav_state_machine_msgs/msg/detail/start_stop_task__builder.hpp
+[7.900s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/include/mav_state_machine_msgs/mav_state_machine_msgs/msg/detail/start_stop_task__struct.hpp
+[7.900s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/include/mav_state_machine_msgs/mav_state_machine_msgs/msg/detail/start_stop_task__traits.hpp
+[7.900s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/include/mav_state_machine_msgs/mav_state_machine_msgs/msg/detail/start_stop_task__type_support.hpp
+[7.900s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/include/mav_state_machine_msgs/mav_state_machine_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[7.911s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/include/mav_state_machine_msgs/mav_state_machine_msgs/msg/start_stop_task.hpp
+[7.950s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/include/mav_state_machine_msgs/mav_state_machine_msgs/srv/detail/run_task_service__builder.hpp
+[7.974s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/include/mav_state_machine_msgs/mav_state_machine_msgs/srv/detail/run_task_service__struct.hpp
+[8.000s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/include/mav_state_machine_msgs/mav_state_machine_msgs/srv/detail/run_task_service__traits.hpp
+[8.056s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/include/mav_state_machine_msgs/mav_state_machine_msgs/srv/detail/run_task_service__type_support.hpp
+[8.110s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/include/mav_state_machine_msgs/mav_state_machine_msgs/srv/run_task_service.hpp
+[8.136s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/include/mav_state_machine_msgs/mav_state_machine_msgs/msg/detail/start_stop_task__rosidl_typesupport_fastrtps_cpp.hpp
+[8.162s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/include/mav_state_machine_msgs/mav_state_machine_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[8.188s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/include/mav_state_machine_msgs/mav_state_machine_msgs/srv/detail/run_task_service__rosidl_typesupport_fastrtps_cpp.hpp
+[8.203s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/include/mav_state_machine_msgs/mav_state_machine_msgs/msg/detail/start_stop_task__rosidl_typesupport_introspection_c.h
+[8.234s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/include/mav_state_machine_msgs/mav_state_machine_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[8.257s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/include/mav_state_machine_msgs/mav_state_machine_msgs/srv/detail/run_task_service__rosidl_typesupport_introspection_c.h
+[8.291s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/include/mav_state_machine_msgs/mav_state_machine_msgs/msg/detail/start_stop_task__rosidl_typesupport_introspection_cpp.hpp
+[8.314s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/include/mav_state_machine_msgs/mav_state_machine_msgs/srv/detail/run_task_service__rosidl_typesupport_introspection_cpp.hpp
+[8.339s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/share/mav_state_machine_msgs/msg/StartStopTask.idl
+[8.356s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/share/mav_state_machine_msgs/srv/RunTaskService.idl
+[8.375s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/share/mav_state_machine_msgs/msg/StartStopTask.msg
+[8.392s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/share/mav_state_machine_msgs/srv/RunTaskService.srv
+[8.424s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/share/mav_state_machine_msgs/srv/RunTaskService_Request.msg
+[8.435s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/share/mav_state_machine_msgs/srv/RunTaskService_Response.msg
+[8.461s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/share/ament_index/resource_index/package_run_dependencies/mav_state_machine_msgs
+[8.482s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/share/ament_index/resource_index/parent_prefix_path/mav_state_machine_msgs
+[8.501s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/share/mav_state_machine_msgs/environment/ament_prefix_path.sh
+[8.530s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/share/mav_state_machine_msgs/environment/ament_prefix_path.dsv
+[8.550s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/share/mav_state_machine_msgs/environment/path.sh
+[8.571s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/share/mav_state_machine_msgs/environment/path.dsv
+[8.604s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/share/mav_state_machine_msgs/local_setup.bash
+[8.634s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/share/mav_state_machine_msgs/local_setup.sh
+[8.650s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/share/mav_state_machine_msgs/local_setup.zsh
+[8.676s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/share/mav_state_machine_msgs/local_setup.dsv
+[8.711s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/share/mav_state_machine_msgs/package.dsv
+[8.741s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/share/ament_index/resource_index/packages/mav_state_machine_msgs
+[8.764s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/share/mav_state_machine_msgs/cmake/rosidl_cmake-extras.cmake
+[8.786s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/share/mav_state_machine_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[8.802s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/share/mav_state_machine_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[8.854s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/share/mav_state_machine_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[8.875s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/share/mav_state_machine_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[8.886s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/share/mav_state_machine_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[8.909s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/share/mav_state_machine_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[8.932s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/share/mav_state_machine_msgs/cmake/rosidl_cmake_aggregate_target-extras.cmake
+[8.956s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/share/mav_state_machine_msgs/cmake/mav_state_machine_msgsConfig.cmake
+[8.978s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/share/mav_state_machine_msgs/cmake/mav_state_machine_msgsConfig-version.cmake
+[9.000s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/share/mav_state_machine_msgs/package.xml
+[9.046s] -- Installing: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/lib/libmav_state_machine_msgs__rosidl_generator_c.so
+[9.046s] -- Set runtime path of "/home/rostheboss/pico_ws/install/mav_state_machine_msgs/lib/libmav_state_machine_msgs__rosidl_generator_c.so" to ""
+[9.046s] -- Installing: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/lib/libmav_state_machine_msgs__rosidl_typesupport_fastrtps_c.so
+[9.046s] -- Set runtime path of "/home/rostheboss/pico_ws/install/mav_state_machine_msgs/lib/libmav_state_machine_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+[9.046s] -- Installing: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/lib/libmav_state_machine_msgs__rosidl_typesupport_fastrtps_cpp.so
+[9.046s] -- Set runtime path of "/home/rostheboss/pico_ws/install/mav_state_machine_msgs/lib/libmav_state_machine_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+[9.046s] -- Installing: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/lib/libmav_state_machine_msgs__rosidl_typesupport_introspection_c.so
+[9.046s] -- Set runtime path of "/home/rostheboss/pico_ws/install/mav_state_machine_msgs/lib/libmav_state_machine_msgs__rosidl_typesupport_introspection_c.so" to ""
+[9.049s] -- Installing: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/lib/libmav_state_machine_msgs__rosidl_typesupport_c.so
+[9.049s] -- Set runtime path of "/home/rostheboss/pico_ws/install/mav_state_machine_msgs/lib/libmav_state_machine_msgs__rosidl_typesupport_c.so" to ""
+[9.049s] -- Installing: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/lib/libmav_state_machine_msgs__rosidl_typesupport_introspection_cpp.so
+[9.050s] -- Set runtime path of "/home/rostheboss/pico_ws/install/mav_state_machine_msgs/lib/libmav_state_machine_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+[9.050s] -- Installing: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/lib/libmav_state_machine_msgs__rosidl_typesupport_cpp.so
+[9.050s] -- Set runtime path of "/home/rostheboss/pico_ws/install/mav_state_machine_msgs/lib/libmav_state_machine_msgs__rosidl_typesupport_cpp.so" to ""
+[9.053s] -- Installing: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/share/mav_state_machine_msgs/cmake/export_mav_state_machine_msgs__rosidl_generator_cExport.cmake
+[9.053s] -- Installing: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/share/mav_state_machine_msgs/cmake/export_mav_state_machine_msgs__rosidl_generator_cExport-noconfig.cmake
+[9.053s] -- Installing: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/share/mav_state_machine_msgs/cmake/export_mav_state_machine_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[9.053s] -- Installing: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/share/mav_state_machine_msgs/cmake/export_mav_state_machine_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[9.053s] -- Installing: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/share/mav_state_machine_msgs/cmake/export_mav_state_machine_msgs__rosidl_generator_cppExport.cmake
+[9.054s] -- Installing: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/share/mav_state_machine_msgs/cmake/export_mav_state_machine_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[9.054s] -- Installing: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/share/mav_state_machine_msgs/cmake/export_mav_state_machine_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[9.057s] -- Installing: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/share/mav_state_machine_msgs/cmake/mav_state_machine_msgs__rosidl_typesupport_introspection_cExport.cmake
+[9.057s] -- Installing: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/share/mav_state_machine_msgs/cmake/mav_state_machine_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[9.057s] -- Installing: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/share/mav_state_machine_msgs/cmake/mav_state_machine_msgs__rosidl_typesupport_cExport.cmake
+[9.057s] -- Installing: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/share/mav_state_machine_msgs/cmake/mav_state_machine_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[9.059s] -- Installing: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/share/mav_state_machine_msgs/cmake/mav_state_machine_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[9.059s] -- Installing: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/share/mav_state_machine_msgs/cmake/mav_state_machine_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[9.059s] -- Installing: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/share/mav_state_machine_msgs/cmake/mav_state_machine_msgs__rosidl_typesupport_cppExport.cmake
+[9.059s] -- Installing: /home/rostheboss/pico_ws/install/mav_state_machine_msgs/share/mav_state_machine_msgs/cmake/mav_state_machine_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[9.068s] Invoked command in '/home/rostheboss/pico_ws/build/mav_state_machine_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/rostheboss/pico_ws/build/mav_state_machine_msgs

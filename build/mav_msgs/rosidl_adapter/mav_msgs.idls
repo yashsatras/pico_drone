@@ -1,0 +1,8 @@
+/home/rostheboss/pico_ws/build/mav_msgs/rosidl_adapter/mav_msgs:msg/Actuators.idl
+/home/rostheboss/pico_ws/build/mav_msgs/rosidl_adapter/mav_msgs:msg/AttitudeThrust.idl
+/home/rostheboss/pico_ws/build/mav_msgs/rosidl_adapter/mav_msgs:msg/FilteredSensorData.idl
+/home/rostheboss/pico_ws/build/mav_msgs/rosidl_adapter/mav_msgs:msg/GpsWaypoint.idl
+/home/rostheboss/pico_ws/build/mav_msgs/rosidl_adapter/mav_msgs:msg/RateThrust.idl
+/home/rostheboss/pico_ws/build/mav_msgs/rosidl_adapter/mav_msgs:msg/RollPitchYawrateThrust.idl
+/home/rostheboss/pico_ws/build/mav_msgs/rosidl_adapter/mav_msgs:msg/Status.idl
+/home/rostheboss/pico_ws/build/mav_msgs/rosidl_adapter/mav_msgs:msg/TorqueThrust.idl

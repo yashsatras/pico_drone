@@ -1,0 +1,1 @@
+/home/rostheboss/pico_ws/build/whycode_interfaces/rosidl_typesupport_fastrtps_cpp/whycode_interfaces/srv/detail/get_gui_settings__rosidl_typesupport_fastrtps_cpp.hpp

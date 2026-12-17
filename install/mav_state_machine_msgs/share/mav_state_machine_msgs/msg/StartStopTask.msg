@@ -1,0 +1,1 @@
+/home/rostheboss/pico_ws/src/mav_comm/mav_state_machine_msgs/msg/StartStopTask.msg

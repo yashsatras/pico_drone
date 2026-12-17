@@ -1,0 +1,1 @@
+/home/rostheboss/pico_ws/build/waypoint_navigation/rosidl_generator_c/waypoint_navigation/srv/detail/get_waypoints__struct.h

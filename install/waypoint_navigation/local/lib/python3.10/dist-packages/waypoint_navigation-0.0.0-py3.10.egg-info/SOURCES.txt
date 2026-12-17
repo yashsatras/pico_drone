@@ -1,0 +1,1 @@
+/home/rostheboss/pico_ws/build/waypoint_navigation/ament_cmake_python/waypoint_navigation/waypoint_navigation.egg-info/SOURCES.txt

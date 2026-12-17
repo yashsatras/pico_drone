@@ -1,0 +1,1 @@
+/home/rostheboss/pico_ws/build/waypoint_navigation/rosidl_generator_rs/waypoint_navigation/rust/build.rs

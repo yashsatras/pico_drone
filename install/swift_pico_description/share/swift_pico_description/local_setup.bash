@@ -1,0 +1,1 @@
+/home/rostheboss/pico_ws/build/swift_pico_description/ament_cmake_environment_hooks/local_setup.bash

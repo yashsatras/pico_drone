@@ -1,0 +1,1 @@
+/home/rostheboss/pico_ws/build/whycode/ament_cmake_environment_hooks/local_setup.bash

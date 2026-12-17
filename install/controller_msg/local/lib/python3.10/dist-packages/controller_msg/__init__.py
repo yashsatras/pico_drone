@@ -1,0 +1,1 @@
+/home/rostheboss/pico_ws/build/controller_msg/rosidl_generator_py/controller_msg/__init__.py

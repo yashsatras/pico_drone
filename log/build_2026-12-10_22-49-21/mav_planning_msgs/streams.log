@@ -1,0 +1,511 @@
+[0.018s] Invoking command in '/home/rostheboss/pico_ws/build/mav_planning_msgs': CMAKE_PREFIX_PATH=/home/rostheboss/pico_ws/install/mav_msgs:/home/rostheboss/pico_ws/install/whycode:/home/rostheboss/pico_ws/install/swift_pico:/home/rostheboss/pico_ws/install/waypoint_navigation:/home/rostheboss/pico_ws/install/whycode_interfaces:/home/rostheboss/pico_ws/install/swift_pico_description:/home/rostheboss/pico_ws/install/rotors_swift_interface:/home/rostheboss/pico_ws/install/swift_msgs:/home/rostheboss/pico_ws/install/rotors_swift_gazebo:/home/rostheboss/pico_ws/install/rotors_swift_description:/home/rostheboss/pico_ws/install/rotors_control:/home/rostheboss/pico_ws/install/pid_tune:/home/rostheboss/pico_ws/install/mav_comm:/home/rostheboss/pico_ws/install/mav_system_msgs:/home/rostheboss/pico_ws/install/mav_state_machine_msgs:/home/rostheboss/pico_ws/install/mav_planning_msgs:/home/rostheboss/pico_ws/install/error_msg:/home/rostheboss/pico_ws/install/controller_msg:/home/rostheboss/slambot/install/slambot:/home/rostheboss/eYRC_26-27_Hola-The-Explorer/Software/workspace/install/task_1c:/home/rostheboss/eYRC_26-27_Hola-The-Explorer/Software/workspace/install/task_1b:/home/rostheboss/eYRC_26-27_Hola-The-Explorer/Software/workspace/install/hb_description:/home/rostheboss/eYRC_26-27_Hola-The-Explorer/Software/workspace/install/task_1a:/home/rostheboss/eYRC_26-27_Hola-The-Explorer/Software/workspace/install/shape_interface:/opt/ros/humble LD_LIBRARY_PATH=/home/rostheboss/pico_ws/install/mav_msgs/lib:/home/rostheboss/mujoco_env/lib/python3.10/site-packages/mujoco:/home/rostheboss/mujoco_env/lib/python3.10/site-packages/mujoco:/home/rostheboss/pico_ws/install/waypoint_navigation/lib:/home/rostheboss/pico_ws/install/whycode_interfaces/lib:/home/rostheboss/pico_ws/install/swift_msgs/lib:/home/rostheboss/pico_ws/install/rotors_control/lib:/home/rostheboss/pico_ws/install/mav_system_msgs/lib:/home/rostheboss/pico_ws/install/mav_state_machine_msgs/lib:/home/rostheboss/pico_ws/install/mav_planning_msgs/lib:/home/rostheboss/pico_ws/install/error_msg/lib:/home/rostheboss/pico_ws/install/controller_msg/lib:/home/rostheboss/eYRC_26-27_Hola-The-Explorer/Software/workspace/install/hb_description/lib:/home/rostheboss/eYRC_26-27_Hola-The-Explorer/Software/workspace/install/shape_interface/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake /home/rostheboss/pico_ws/src/mav_comm/mav_planning_msgs -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rostheboss/pico_ws/install/mav_planning_msgs
+[0.079s] -- The C compiler identification is GNU 11.4.0
+[0.133s] -- The CXX compiler identification is GNU 11.4.0
+[0.138s] -- Detecting C compiler ABI info
+[0.213s] -- Detecting C compiler ABI info - done
+[0.220s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.220s] -- Detecting C compile features
+[0.220s] -- Detecting C compile features - done
+[0.223s] -- Detecting CXX compiler ABI info
+[0.310s] -- Detecting CXX compiler ABI info - done
+[0.318s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.319s] -- Detecting CXX compile features
+[0.319s] -- Detecting CXX compile features - done
+[0.320s] -- Found ament_cmake: 1.3.15 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.687s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.738s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.765s] -- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[0.769s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.775s] -- Found rosidl_adapter: 3.1.10 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.826s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.874s] -- Found builtin_interfaces: 1.2.3 (/opt/ros/humble/share/builtin_interfaces/cmake)
+[0.891s] -- Found geometry_msgs: 4.9.2 (/opt/ros/humble/share/geometry_msgs/cmake)
+[0.920s] -- Found mav_msgs: 3.3.3 (/home/rostheboss/pico_ws/install/mav_msgs/share/mav_msgs/cmake)
+[0.985s] -- Found sensor_msgs: 4.9.2 (/opt/ros/humble/share/sensor_msgs/cmake)
+[1.951s] -- Found ament_cmake_ros: 0.10.1 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[2.779s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[3.746s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[3.815s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[3.824s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[3.888s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[3.889s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[3.890s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[3.890s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[3.934s] -- Found PythonExtra: .so  
+[4.579s] -- Configuring done
+[4.762s] -- Generating done
+[4.803s] -- Build files have been written to: /home/rostheboss/pico_ws/build/mav_planning_msgs
+[4.837s] Invoked command in '/home/rostheboss/pico_ws/build/mav_planning_msgs' returned '0': CMAKE_PREFIX_PATH=/home/rostheboss/pico_ws/install/mav_msgs:/home/rostheboss/pico_ws/install/whycode:/home/rostheboss/pico_ws/install/swift_pico:/home/rostheboss/pico_ws/install/waypoint_navigation:/home/rostheboss/pico_ws/install/whycode_interfaces:/home/rostheboss/pico_ws/install/swift_pico_description:/home/rostheboss/pico_ws/install/rotors_swift_interface:/home/rostheboss/pico_ws/install/swift_msgs:/home/rostheboss/pico_ws/install/rotors_swift_gazebo:/home/rostheboss/pico_ws/install/rotors_swift_description:/home/rostheboss/pico_ws/install/rotors_control:/home/rostheboss/pico_ws/install/pid_tune:/home/rostheboss/pico_ws/install/mav_comm:/home/rostheboss/pico_ws/install/mav_system_msgs:/home/rostheboss/pico_ws/install/mav_state_machine_msgs:/home/rostheboss/pico_ws/install/mav_planning_msgs:/home/rostheboss/pico_ws/install/error_msg:/home/rostheboss/pico_ws/install/controller_msg:/home/rostheboss/slambot/install/slambot:/home/rostheboss/eYRC_26-27_Hola-The-Explorer/Software/workspace/install/task_1c:/home/rostheboss/eYRC_26-27_Hola-The-Explorer/Software/workspace/install/task_1b:/home/rostheboss/eYRC_26-27_Hola-The-Explorer/Software/workspace/install/hb_description:/home/rostheboss/eYRC_26-27_Hola-The-Explorer/Software/workspace/install/task_1a:/home/rostheboss/eYRC_26-27_Hola-The-Explorer/Software/workspace/install/shape_interface:/opt/ros/humble LD_LIBRARY_PATH=/home/rostheboss/pico_ws/install/mav_msgs/lib:/home/rostheboss/mujoco_env/lib/python3.10/site-packages/mujoco:/home/rostheboss/mujoco_env/lib/python3.10/site-packages/mujoco:/home/rostheboss/pico_ws/install/waypoint_navigation/lib:/home/rostheboss/pico_ws/install/whycode_interfaces/lib:/home/rostheboss/pico_ws/install/swift_msgs/lib:/home/rostheboss/pico_ws/install/rotors_control/lib:/home/rostheboss/pico_ws/install/mav_system_msgs/lib:/home/rostheboss/pico_ws/install/mav_state_machine_msgs/lib:/home/rostheboss/pico_ws/install/mav_planning_msgs/lib:/home/rostheboss/pico_ws/install/error_msg/lib:/home/rostheboss/pico_ws/install/controller_msg/lib:/home/rostheboss/eYRC_26-27_Hola-The-Explorer/Software/workspace/install/hb_description/lib:/home/rostheboss/eYRC_26-27_Hola-The-Explorer/Software/workspace/install/shape_interface/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake /home/rostheboss/pico_ws/src/mav_comm/mav_planning_msgs -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rostheboss/pico_ws/install/mav_planning_msgs
+[4.837s] Invoking command in '/home/rostheboss/pico_ws/build/mav_planning_msgs': CMAKE_PREFIX_PATH=/home/rostheboss/pico_ws/install/mav_msgs:/home/rostheboss/pico_ws/install/whycode:/home/rostheboss/pico_ws/install/swift_pico:/home/rostheboss/pico_ws/install/waypoint_navigation:/home/rostheboss/pico_ws/install/whycode_interfaces:/home/rostheboss/pico_ws/install/swift_pico_description:/home/rostheboss/pico_ws/install/rotors_swift_interface:/home/rostheboss/pico_ws/install/swift_msgs:/home/rostheboss/pico_ws/install/rotors_swift_gazebo:/home/rostheboss/pico_ws/install/rotors_swift_description:/home/rostheboss/pico_ws/install/rotors_control:/home/rostheboss/pico_ws/install/pid_tune:/home/rostheboss/pico_ws/install/mav_comm:/home/rostheboss/pico_ws/install/mav_system_msgs:/home/rostheboss/pico_ws/install/mav_state_machine_msgs:/home/rostheboss/pico_ws/install/mav_planning_msgs:/home/rostheboss/pico_ws/install/error_msg:/home/rostheboss/pico_ws/install/controller_msg:/home/rostheboss/slambot/install/slambot:/home/rostheboss/eYRC_26-27_Hola-The-Explorer/Software/workspace/install/task_1c:/home/rostheboss/eYRC_26-27_Hola-The-Explorer/Software/workspace/install/task_1b:/home/rostheboss/eYRC_26-27_Hola-The-Explorer/Software/workspace/install/hb_description:/home/rostheboss/eYRC_26-27_Hola-The-Explorer/Software/workspace/install/task_1a:/home/rostheboss/eYRC_26-27_Hola-The-Explorer/Software/workspace/install/shape_interface:/opt/ros/humble LD_LIBRARY_PATH=/home/rostheboss/pico_ws/install/mav_msgs/lib:/home/rostheboss/mujoco_env/lib/python3.10/site-packages/mujoco:/home/rostheboss/mujoco_env/lib/python3.10/site-packages/mujoco:/home/rostheboss/pico_ws/install/waypoint_navigation/lib:/home/rostheboss/pico_ws/install/whycode_interfaces/lib:/home/rostheboss/pico_ws/install/swift_msgs/lib:/home/rostheboss/pico_ws/install/rotors_control/lib:/home/rostheboss/pico_ws/install/mav_system_msgs/lib:/home/rostheboss/pico_ws/install/mav_state_machine_msgs/lib:/home/rostheboss/pico_ws/install/mav_planning_msgs/lib:/home/rostheboss/pico_ws/install/error_msg/lib:/home/rostheboss/pico_ws/install/controller_msg/lib:/home/rostheboss/eYRC_26-27_Hola-The-Explorer/Software/workspace/install/hb_description/lib:/home/rostheboss/eYRC_26-27_Hola-The-Explorer/Software/workspace/install/shape_interface/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/rostheboss/pico_ws/build/mav_planning_msgs -- -j6 -l6
+[4.970s] [  1%] [34m[1mGenerating C code for ROS interfaces[0m
+[5.008s] [  1%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[5.013s] [  2%] [34m[1mGenerating Rust code for ROS interfaces[0m
+[5.065s] [  2%] Built target ament_cmake_python_symlink_mav_planning_msgs
+[5.424s] running egg_info
+[5.448s] creating mav_planning_msgs.egg-info
+[5.448s] writing mav_planning_msgs.egg-info/PKG-INFO
+[5.448s] writing dependency_links to mav_planning_msgs.egg-info/dependency_links.txt
+[5.448s] writing top-level names to mav_planning_msgs.egg-info/top_level.txt
+[5.448s] writing manifest file 'mav_planning_msgs.egg-info/SOURCES.txt'
+[5.519s] reading manifest file 'mav_planning_msgs.egg-info/SOURCES.txt'
+[5.519s] writing manifest file 'mav_planning_msgs.egg-info/SOURCES.txt'
+[5.574s] [  2%] Built target ament_cmake_python_build_mav_planning_msgs_egg
+[6.131s] [  2%] Built target mav_planning_msgs__rs
+[7.785s] [  2%] Built target mav_planning_msgs__cpp
+[7.819s] [  3%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[7.820s] [  4%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[7.841s] [  5%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[8.881s] [  6%] [32mBuilding C object CMakeFiles/mav_planning_msgs__rosidl_generator_c.dir/rosidl_generator_c/mav_planning_msgs/msg/detail/point2_d__functions.c.o[0m
+[8.885s] [  7%] [32mBuilding C object CMakeFiles/mav_planning_msgs__rosidl_generator_c.dir/rosidl_generator_c/mav_planning_msgs/msg/detail/point_cloud_with_pose__functions.c.o[0m
+[8.888s] [  8%] [32mBuilding C object CMakeFiles/mav_planning_msgs__rosidl_generator_c.dir/rosidl_generator_c/mav_planning_msgs/msg/detail/polygon2_d__functions.c.o[0m
+[9.010s] [  8%] [32mBuilding C object CMakeFiles/mav_planning_msgs__rosidl_generator_c.dir/rosidl_generator_c/mav_planning_msgs/msg/detail/polygon_with_holes__functions.c.o[0m
+[9.016s] [  9%] [32mBuilding C object CMakeFiles/mav_planning_msgs__rosidl_generator_c.dir/rosidl_generator_c/mav_planning_msgs/msg/detail/polygon_with_holes_stamped__functions.c.o[0m
+[9.033s] [ 10%] [32mBuilding C object CMakeFiles/mav_planning_msgs__rosidl_generator_c.dir/rosidl_generator_c/mav_planning_msgs/msg/detail/polynomial_segment__functions.c.o[0m
+[9.136s] [ 11%] [32mBuilding C object CMakeFiles/mav_planning_msgs__rosidl_generator_c.dir/rosidl_generator_c/mav_planning_msgs/msg/detail/polynomial_segment4_d__functions.c.o[0m
+[9.148s] [ 12%] [32mBuilding C object CMakeFiles/mav_planning_msgs__rosidl_generator_c.dir/rosidl_generator_c/mav_planning_msgs/msg/detail/polynomial_trajectory__functions.c.o[0m
+[9.162s] [ 13%] [32mBuilding C object CMakeFiles/mav_planning_msgs__rosidl_generator_c.dir/rosidl_generator_c/mav_planning_msgs/msg/detail/polynomial_trajectory4_d__functions.c.o[0m
+[9.276s] [ 13%] [32mBuilding C object CMakeFiles/mav_planning_msgs__rosidl_generator_c.dir/rosidl_generator_c/mav_planning_msgs/srv/detail/planner_service__functions.c.o[0m
+[9.285s] [ 14%] [32mBuilding C object CMakeFiles/mav_planning_msgs__rosidl_generator_c.dir/rosidl_generator_c/mav_planning_msgs/srv/detail/polygon_service__functions.c.o[0m
+[9.317s] [ 15%] [32mBuilding C object CMakeFiles/mav_planning_msgs__rosidl_generator_c.dir/rosidl_generator_c/mav_planning_msgs/srv/detail/change_name_service__functions.c.o[0m
+[9.424s] [ 16%] [32mBuilding CXX object CMakeFiles/mav_planning_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/mav_planning_msgs/msg/point2_d__type_support.cpp.o[0m
+[9.441s] [ 17%] [32mBuilding CXX object CMakeFiles/mav_planning_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/mav_planning_msgs/msg/point_cloud_with_pose__type_support.cpp.o[0m
+[9.444s] [ 17%] [32mBuilding CXX object CMakeFiles/mav_planning_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/mav_planning_msgs/msg/polygon2_d__type_support.cpp.o[0m
+[9.450s] [ 18%] [32m[1mLinking C shared library libmav_planning_msgs__rosidl_generator_c.so[0m
+[9.556s] [ 18%] Built target mav_planning_msgs__rosidl_generator_c
+[9.606s] [ 19%] [32mBuilding CXX object CMakeFiles/mav_planning_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/mav_planning_msgs/msg/polygon_with_holes__type_support.cpp.o[0m
+[9.917s] [ 20%] [32mBuilding CXX object CMakeFiles/mav_planning_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/mav_planning_msgs/msg/detail/point2_d__type_support.cpp.o[0m
+[10.019s] [ 21%] [32mBuilding CXX object CMakeFiles/mav_planning_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/mav_planning_msgs/msg/detail/point_cloud_with_pose__type_support.cpp.o[0m
+[10.027s] [ 22%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[10.038s] [ 22%] [32mBuilding CXX object CMakeFiles/mav_planning_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/mav_planning_msgs/msg/detail/polygon2_d__type_support.cpp.o[0m
+[10.057s] [ 23%] [32mBuilding CXX object CMakeFiles/mav_planning_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/mav_planning_msgs/msg/polygon_with_holes_stamped__type_support.cpp.o[0m
+[10.343s] [ 24%] [32mBuilding CXX object CMakeFiles/mav_planning_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/mav_planning_msgs/msg/detail/dds_fastrtps/point2_d__type_support.cpp.o[0m
+[10.589s] [ 25%] [32mBuilding CXX object CMakeFiles/mav_planning_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/mav_planning_msgs/msg/polynomial_segment__type_support.cpp.o[0m
+[10.885s] [ 26%] [32mBuilding CXX object CMakeFiles/mav_planning_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/mav_planning_msgs/msg/detail/polygon_with_holes__type_support.cpp.o[0m
+[10.897s] [ 27%] [32mBuilding CXX object CMakeFiles/mav_planning_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/mav_planning_msgs/msg/polynomial_segment4_d__type_support.cpp.o[0m
+[11.171s] [ 28%] [32mBuilding CXX object CMakeFiles/mav_planning_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/mav_planning_msgs/msg/polynomial_trajectory__type_support.cpp.o[0m
+[11.347s] [ 29%] [32mBuilding CXX object CMakeFiles/mav_planning_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/mav_planning_msgs/msg/detail/dds_fastrtps/point_cloud_with_pose__type_support.cpp.o[0m
+[11.352s] [ 29%] [32mBuilding CXX object CMakeFiles/mav_planning_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/mav_planning_msgs/msg/polynomial_trajectory4_d__type_support.cpp.o[0m
+[11.561s] [ 30%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[11.603s] [ 31%] [32mBuilding CXX object CMakeFiles/mav_planning_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/mav_planning_msgs/msg/detail/polygon_with_holes_stamped__type_support.cpp.o[0m
+[11.657s] [ 31%] [32mBuilding CXX object CMakeFiles/mav_planning_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/mav_planning_msgs/msg/detail/dds_fastrtps/polygon2_d__type_support.cpp.o[0m
+[12.204s] [ 32%] [32mBuilding CXX object CMakeFiles/mav_planning_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/mav_planning_msgs/srv/planner_service__type_support.cpp.o[0m
+[12.370s] [ 33%] [32mBuilding CXX object CMakeFiles/mav_planning_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/mav_planning_msgs/msg/detail/polynomial_segment__type_support.cpp.o[0m
+[12.501s] [ 34%] [32mBuilding CXX object CMakeFiles/mav_planning_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/mav_planning_msgs/srv/polygon_service__type_support.cpp.o[0m
+[12.715s] [ 35%] [32mBuilding CXX object CMakeFiles/mav_planning_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/mav_planning_msgs/msg/detail/dds_fastrtps/polygon_with_holes__type_support.cpp.o[0m
+[12.776s] [ 35%] [32mBuilding CXX object CMakeFiles/mav_planning_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/mav_planning_msgs/msg/detail/point2_d__type_support_c.cpp.o[0m
+[13.105s] [ 36%] [32mBuilding CXX object CMakeFiles/mav_planning_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/mav_planning_msgs/msg/detail/point_cloud_with_pose__type_support_c.cpp.o[0m
+[13.329s] [ 37%] [32mBuilding CXX object CMakeFiles/mav_planning_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/mav_planning_msgs/srv/change_name_service__type_support.cpp.o[0m
+[13.522s] [ 38%] [32mBuilding CXX object CMakeFiles/mav_planning_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/mav_planning_msgs/msg/detail/polynomial_segment4_d__type_support.cpp.o[0m
+[13.694s] [ 39%] [32mBuilding CXX object CMakeFiles/mav_planning_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/mav_planning_msgs/msg/detail/polynomial_trajectory__type_support.cpp.o[0m
+[13.747s] [ 40%] [32mBuilding CXX object CMakeFiles/mav_planning_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/mav_planning_msgs/msg/detail/dds_fastrtps/polygon_with_holes_stamped__type_support.cpp.o[0m
+[13.849s] [ 41%] [32m[1mLinking CXX shared library libmav_planning_msgs__rosidl_typesupport_cpp.so[0m
+[13.919s] [ 42%] [32mBuilding CXX object CMakeFiles/mav_planning_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/mav_planning_msgs/msg/detail/polygon2_d__type_support_c.cpp.o[0m
+[13.958s] [ 42%] Built target mav_planning_msgs__rosidl_typesupport_cpp
+[13.979s] [ 43%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[14.372s] [ 44%] [32mBuilding CXX object CMakeFiles/mav_planning_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/mav_planning_msgs/msg/detail/polygon_with_holes__type_support_c.cpp.o[0m
+[14.381s] [ 44%] [32mBuilding CXX object CMakeFiles/mav_planning_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/mav_planning_msgs/msg/detail/polynomial_trajectory4_d__type_support.cpp.o[0m
+[14.636s] [ 44%] [32mBuilding C object CMakeFiles/mav_planning_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/mav_planning_msgs/msg/detail/point2_d__type_support.c.o[0m
+[14.710s] [ 45%] [32mBuilding C object CMakeFiles/mav_planning_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/mav_planning_msgs/msg/detail/point_cloud_with_pose__type_support.c.o[0m
+[14.744s] [ 46%] [32mBuilding CXX object CMakeFiles/mav_planning_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/mav_planning_msgs/msg/detail/dds_fastrtps/polynomial_segment__type_support.cpp.o[0m
+[14.764s] [ 47%] [32mBuilding CXX object CMakeFiles/mav_planning_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/mav_planning_msgs/msg/detail/dds_fastrtps/polynomial_segment4_d__type_support.cpp.o[0m
+[14.815s] [ 48%] [32mBuilding C object CMakeFiles/mav_planning_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/mav_planning_msgs/msg/detail/polygon2_d__type_support.c.o[0m
+[14.899s] [ 49%] [32mBuilding C object CMakeFiles/mav_planning_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/mav_planning_msgs/msg/detail/polygon_with_holes__type_support.c.o[0m
+[14.995s] [ 50%] [32mBuilding C object CMakeFiles/mav_planning_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/mav_planning_msgs/msg/detail/polygon_with_holes_stamped__type_support.c.o[0m
+[15.041s] [ 51%] [32mBuilding CXX object CMakeFiles/mav_planning_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/mav_planning_msgs/msg/detail/polygon_with_holes_stamped__type_support_c.cpp.o[0m
+[15.090s] [ 52%] [32mBuilding C object CMakeFiles/mav_planning_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/mav_planning_msgs/msg/detail/polynomial_segment__type_support.c.o[0m
+[15.215s] [ 52%] [32mBuilding C object CMakeFiles/mav_planning_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/mav_planning_msgs/msg/detail/polynomial_segment4_d__type_support.c.o[0m
+[15.248s] [ 52%] [32mBuilding CXX object CMakeFiles/mav_planning_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/mav_planning_msgs/msg/point2_d__type_support.cpp.o[0m
+[15.309s] [ 53%] [32mBuilding CXX object CMakeFiles/mav_planning_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/mav_planning_msgs/msg/point_cloud_with_pose__type_support.cpp.o[0m
+[15.328s] [ 54%] [32mBuilding C object CMakeFiles/mav_planning_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/mav_planning_msgs/msg/detail/polynomial_trajectory__type_support.c.o[0m
+[15.385s] [ 55%] [32mBuilding CXX object CMakeFiles/mav_planning_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/mav_planning_msgs/msg/polygon2_d__type_support.cpp.o[0m
+[15.432s] [ 56%] [32mBuilding CXX object CMakeFiles/mav_planning_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/mav_planning_msgs/srv/detail/planner_service__type_support.cpp.o[0m
+[15.433s] [ 57%] [32mBuilding C object CMakeFiles/mav_planning_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/mav_planning_msgs/msg/detail/polynomial_trajectory4_d__type_support.c.o[0m
+[15.465s] [ 58%] [32mBuilding CXX object CMakeFiles/mav_planning_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/mav_planning_msgs/msg/polygon_with_holes__type_support.cpp.o[0m
+[15.534s] [ 59%] [32mBuilding C object CMakeFiles/mav_planning_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/mav_planning_msgs/srv/detail/planner_service__type_support.c.o[0m
+[15.536s] [ 60%] [32mBuilding CXX object CMakeFiles/mav_planning_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/mav_planning_msgs/msg/polygon_with_holes_stamped__type_support.cpp.o[0m
+[15.597s] [ 61%] [32mBuilding C object CMakeFiles/mav_planning_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/mav_planning_msgs/srv/detail/polygon_service__type_support.c.o[0m
+[15.609s] [ 62%] [32mBuilding CXX object CMakeFiles/mav_planning_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/mav_planning_msgs/msg/polynomial_segment__type_support.cpp.o[0m
+[15.682s] [ 62%] [32mBuilding CXX object CMakeFiles/mav_planning_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/mav_planning_msgs/msg/polynomial_segment4_d__type_support.cpp.o[0m
+[15.700s] [ 63%] [32mBuilding CXX object CMakeFiles/mav_planning_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/mav_planning_msgs/msg/detail/polynomial_segment__type_support_c.cpp.o[0m
+[15.707s] [ 64%] [32mBuilding C object CMakeFiles/mav_planning_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/mav_planning_msgs/srv/detail/change_name_service__type_support.c.o[0m
+[15.737s] [ 65%] [32mBuilding CXX object CMakeFiles/mav_planning_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/mav_planning_msgs/msg/detail/dds_fastrtps/polynomial_trajectory__type_support.cpp.o[0m
+[15.755s] [ 66%] [32mBuilding CXX object CMakeFiles/mav_planning_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/mav_planning_msgs/msg/polynomial_trajectory__type_support.cpp.o[0m
+[15.810s] [ 66%] [32m[1mLinking C shared library libmav_planning_msgs__rosidl_typesupport_introspection_c.so[0m
+[15.821s] [ 67%] [32mBuilding CXX object CMakeFiles/mav_planning_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/mav_planning_msgs/msg/polynomial_trajectory4_d__type_support.cpp.o[0m
+[15.899s] [ 68%] [32mBuilding CXX object CMakeFiles/mav_planning_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/mav_planning_msgs/srv/planner_service__type_support.cpp.o[0m
+[15.917s] [ 68%] Built target mav_planning_msgs__rosidl_typesupport_introspection_c
+[15.958s] [ 69%] [32mBuilding CXX object CMakeFiles/mav_planning_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/mav_planning_msgs/srv/polygon_service__type_support.cpp.o[0m
+[15.996s] [ 70%] [32mBuilding CXX object CMakeFiles/mav_planning_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/mav_planning_msgs/srv/change_name_service__type_support.cpp.o[0m
+[16.036s] [ 70%] [32m[1mLinking CXX shared library libmav_planning_msgs__rosidl_typesupport_c.so[0m
+[16.118s] [ 70%] Built target mav_planning_msgs__rosidl_typesupport_c
+[16.205s] [ 70%] [32mBuilding CXX object CMakeFiles/mav_planning_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/mav_planning_msgs/msg/detail/polynomial_segment4_d__type_support_c.cpp.o[0m
+[16.244s] [ 71%] [32mBuilding CXX object CMakeFiles/mav_planning_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/mav_planning_msgs/srv/detail/change_name_service__type_support.cpp.o[0m
+[16.432s] [ 72%] [32mBuilding CXX object CMakeFiles/mav_planning_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/mav_planning_msgs/srv/detail/dds_fastrtps/planner_service__type_support.cpp.o[0m
+[16.665s] [ 73%] [32mBuilding CXX object CMakeFiles/mav_planning_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/mav_planning_msgs/msg/detail/polynomial_trajectory4_d__type_support_c.cpp.o[0m
+[16.667s] [ 74%] [32mBuilding CXX object CMakeFiles/mav_planning_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/mav_planning_msgs/srv/detail/polygon_service__type_support.cpp.o[0m
+[17.054s] [ 75%] [32mBuilding CXX object CMakeFiles/mav_planning_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/mav_planning_msgs/srv/detail/dds_fastrtps/polygon_service__type_support.cpp.o[0m
+[17.103s] [ 76%] [32mBuilding CXX object CMakeFiles/mav_planning_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/mav_planning_msgs/srv/detail/planner_service__type_support_c.cpp.o[0m
+[17.402s] [ 77%] [32m[1mLinking CXX shared library libmav_planning_msgs__rosidl_typesupport_introspection_cpp.so[0m
+[17.553s] [ 78%] [32mBuilding CXX object CMakeFiles/mav_planning_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/mav_planning_msgs/msg/detail/polynomial_trajectory__type_support_c.cpp.o[0m
+[17.612s] [ 78%] Built target mav_planning_msgs__rosidl_typesupport_introspection_cpp
+[17.736s] [ 79%] [32mBuilding CXX object CMakeFiles/mav_planning_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/mav_planning_msgs/srv/detail/dds_fastrtps/change_name_service__type_support.cpp.o[0m
+[17.996s] [ 80%] [32mBuilding CXX object CMakeFiles/mav_planning_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/mav_planning_msgs/srv/detail/change_name_service__type_support_c.cpp.o[0m
+[18.236s] [ 80%] [32mBuilding CXX object CMakeFiles/mav_planning_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/mav_planning_msgs/msg/detail/dds_fastrtps/polynomial_trajectory4_d__type_support.cpp.o[0m
+[18.422s] [ 81%] [32mBuilding CXX object CMakeFiles/mav_planning_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/mav_planning_msgs/srv/detail/polygon_service__type_support_c.cpp.o[0m
+[18.675s] [ 81%] [32m[1mLinking CXX shared library libmav_planning_msgs__rosidl_typesupport_fastrtps_c.so[0m
+[18.736s] [ 81%] Built target mav_planning_msgs__rosidl_typesupport_fastrtps_c
+[18.768s] [ 82%] [32m[1mLinking CXX shared library libmav_planning_msgs__rosidl_typesupport_fastrtps_cpp.so[0m
+[18.868s] [ 82%] Built target mav_planning_msgs__rosidl_typesupport_fastrtps_cpp
+[18.891s] [ 82%] Built target mav_planning_msgs
+[18.915s] [ 83%] [34m[1mGenerating Python code for ROS interfaces[0m
+[21.201s] [ 83%] Built target mav_planning_msgs__py
+[21.223s] [ 84%] [32mBuilding C object CMakeFiles/mav_planning_msgs__rosidl_generator_py.dir/rosidl_generator_py/mav_planning_msgs/msg/_point2_d_s.c.o[0m
+[21.224s] [ 85%] [32mBuilding C object CMakeFiles/mav_planning_msgs__rosidl_generator_py.dir/rosidl_generator_py/mav_planning_msgs/msg/_point_cloud_with_pose_s.c.o[0m
+[21.333s] [ 86%] [32mBuilding C object CMakeFiles/mav_planning_msgs__rosidl_generator_py.dir/rosidl_generator_py/mav_planning_msgs/msg/_polynomial_segment_s.c.o[0m
+[21.343s] [ 87%] [32mBuilding C object CMakeFiles/mav_planning_msgs__rosidl_generator_py.dir/rosidl_generator_py/mav_planning_msgs/msg/_polynomial_segment4_d_s.c.o[0m
+[21.477s] [ 88%] [32mBuilding C object CMakeFiles/mav_planning_msgs__rosidl_generator_py.dir/rosidl_generator_py/mav_planning_msgs/msg/_polynomial_trajectory_s.c.o[0m
+[21.490s] [ 88%] [32mBuilding C object CMakeFiles/mav_planning_msgs__rosidl_generator_py.dir/rosidl_generator_py/mav_planning_msgs/msg/_polynomial_trajectory4_d_s.c.o[0m
+[21.587s] [ 89%] [32mBuilding C object CMakeFiles/mav_planning_msgs__rosidl_generator_py.dir/rosidl_generator_py/mav_planning_msgs/srv/_planner_service_s.c.o[0m
+[21.603s] [ 90%] [32mBuilding C object CMakeFiles/mav_planning_msgs__rosidl_generator_py.dir/rosidl_generator_py/mav_planning_msgs/srv/_polygon_service_s.c.o[0m
+[21.713s] [ 91%] [32mBuilding C object CMakeFiles/mav_planning_msgs__rosidl_generator_py.dir/rosidl_generator_py/mav_planning_msgs/srv/_change_name_service_s.c.o[0m
+[21.723s] [ 92%] [32mBuilding C object CMakeFiles/mav_planning_msgs__rosidl_generator_py.dir/rosidl_generator_py/mav_planning_msgs/msg/_polygon_with_holes_stamped_s.c.o[0m
+[21.805s] [ 93%] [32mBuilding C object CMakeFiles/mav_planning_msgs__rosidl_generator_py.dir/rosidl_generator_py/mav_planning_msgs/msg/_polygon_with_holes_s.c.o[0m
+[21.847s] [ 93%] [32mBuilding C object CMakeFiles/mav_planning_msgs__rosidl_generator_py.dir/rosidl_generator_py/mav_planning_msgs/msg/_polygon2_d_s.c.o[0m
+[21.963s] [ 94%] [32m[1mLinking C shared library rosidl_generator_py/mav_planning_msgs/libmav_planning_msgs__rosidl_generator_py.so[0m
+[22.016s] [ 94%] Built target mav_planning_msgs__rosidl_generator_py
+[22.034s] [ 95%] [32mBuilding C object CMakeFiles/mav_planning_msgs__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/mav_planning_msgs/_mav_planning_msgs_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[22.041s] [ 96%] [32mBuilding C object CMakeFiles/mav_planning_msgs__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/mav_planning_msgs/_mav_planning_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[22.133s] [ 97%] [32m[1mLinking C shared library rosidl_generator_py/mav_planning_msgs/mav_planning_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[22.170s] [ 97%] Built target mav_planning_msgs__rosidl_typesupport_introspection_c__pyext
+[22.186s] [ 98%] [32mBuilding C object CMakeFiles/mav_planning_msgs__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/mav_planning_msgs/_mav_planning_msgs_s.ep.rosidl_typesupport_c.c.o[0m
+[22.200s] [ 99%] [32m[1mLinking C shared library rosidl_generator_py/mav_planning_msgs/mav_planning_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[22.234s] [ 99%] Built target mav_planning_msgs__rosidl_typesupport_fastrtps_c__pyext
+[22.298s] [100%] [32m[1mLinking C shared library rosidl_generator_py/mav_planning_msgs/mav_planning_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[22.330s] [100%] Built target mav_planning_msgs__rosidl_typesupport_c__pyext
+[22.338s] Invoked command in '/home/rostheboss/pico_ws/build/mav_planning_msgs' returned '0': CMAKE_PREFIX_PATH=/home/rostheboss/pico_ws/install/mav_msgs:/home/rostheboss/pico_ws/install/whycode:/home/rostheboss/pico_ws/install/swift_pico:/home/rostheboss/pico_ws/install/waypoint_navigation:/home/rostheboss/pico_ws/install/whycode_interfaces:/home/rostheboss/pico_ws/install/swift_pico_description:/home/rostheboss/pico_ws/install/rotors_swift_interface:/home/rostheboss/pico_ws/install/swift_msgs:/home/rostheboss/pico_ws/install/rotors_swift_gazebo:/home/rostheboss/pico_ws/install/rotors_swift_description:/home/rostheboss/pico_ws/install/rotors_control:/home/rostheboss/pico_ws/install/pid_tune:/home/rostheboss/pico_ws/install/mav_comm:/home/rostheboss/pico_ws/install/mav_system_msgs:/home/rostheboss/pico_ws/install/mav_state_machine_msgs:/home/rostheboss/pico_ws/install/mav_planning_msgs:/home/rostheboss/pico_ws/install/error_msg:/home/rostheboss/pico_ws/install/controller_msg:/home/rostheboss/slambot/install/slambot:/home/rostheboss/eYRC_26-27_Hola-The-Explorer/Software/workspace/install/task_1c:/home/rostheboss/eYRC_26-27_Hola-The-Explorer/Software/workspace/install/task_1b:/home/rostheboss/eYRC_26-27_Hola-The-Explorer/Software/workspace/install/hb_description:/home/rostheboss/eYRC_26-27_Hola-The-Explorer/Software/workspace/install/task_1a:/home/rostheboss/eYRC_26-27_Hola-The-Explorer/Software/workspace/install/shape_interface:/opt/ros/humble LD_LIBRARY_PATH=/home/rostheboss/pico_ws/install/mav_msgs/lib:/home/rostheboss/mujoco_env/lib/python3.10/site-packages/mujoco:/home/rostheboss/mujoco_env/lib/python3.10/site-packages/mujoco:/home/rostheboss/pico_ws/install/waypoint_navigation/lib:/home/rostheboss/pico_ws/install/whycode_interfaces/lib:/home/rostheboss/pico_ws/install/swift_msgs/lib:/home/rostheboss/pico_ws/install/rotors_control/lib:/home/rostheboss/pico_ws/install/mav_system_msgs/lib:/home/rostheboss/pico_ws/install/mav_state_machine_msgs/lib:/home/rostheboss/pico_ws/install/mav_planning_msgs/lib:/home/rostheboss/pico_ws/install/error_msg/lib:/home/rostheboss/pico_ws/install/controller_msg/lib:/home/rostheboss/eYRC_26-27_Hola-The-Explorer/Software/workspace/install/hb_description/lib:/home/rostheboss/eYRC_26-27_Hola-The-Explorer/Software/workspace/install/shape_interface/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/rostheboss/pico_ws/build/mav_planning_msgs -- -j6 -l6
+[22.340s] Invoking command in '/home/rostheboss/pico_ws/build/mav_planning_msgs': CMAKE_PREFIX_PATH=/home/rostheboss/pico_ws/install/mav_msgs:/home/rostheboss/pico_ws/install/whycode:/home/rostheboss/pico_ws/install/swift_pico:/home/rostheboss/pico_ws/install/waypoint_navigation:/home/rostheboss/pico_ws/install/whycode_interfaces:/home/rostheboss/pico_ws/install/swift_pico_description:/home/rostheboss/pico_ws/install/rotors_swift_interface:/home/rostheboss/pico_ws/install/swift_msgs:/home/rostheboss/pico_ws/install/rotors_swift_gazebo:/home/rostheboss/pico_ws/install/rotors_swift_description:/home/rostheboss/pico_ws/install/rotors_control:/home/rostheboss/pico_ws/install/pid_tune:/home/rostheboss/pico_ws/install/mav_comm:/home/rostheboss/pico_ws/install/mav_system_msgs:/home/rostheboss/pico_ws/install/mav_state_machine_msgs:/home/rostheboss/pico_ws/install/mav_planning_msgs:/home/rostheboss/pico_ws/install/error_msg:/home/rostheboss/pico_ws/install/controller_msg:/home/rostheboss/slambot/install/slambot:/home/rostheboss/eYRC_26-27_Hola-The-Explorer/Software/workspace/install/task_1c:/home/rostheboss/eYRC_26-27_Hola-The-Explorer/Software/workspace/install/task_1b:/home/rostheboss/eYRC_26-27_Hola-The-Explorer/Software/workspace/install/hb_description:/home/rostheboss/eYRC_26-27_Hola-The-Explorer/Software/workspace/install/task_1a:/home/rostheboss/eYRC_26-27_Hola-The-Explorer/Software/workspace/install/shape_interface:/opt/ros/humble LD_LIBRARY_PATH=/home/rostheboss/pico_ws/install/mav_msgs/lib:/home/rostheboss/mujoco_env/lib/python3.10/site-packages/mujoco:/home/rostheboss/mujoco_env/lib/python3.10/site-packages/mujoco:/home/rostheboss/pico_ws/install/waypoint_navigation/lib:/home/rostheboss/pico_ws/install/whycode_interfaces/lib:/home/rostheboss/pico_ws/install/swift_msgs/lib:/home/rostheboss/pico_ws/install/rotors_control/lib:/home/rostheboss/pico_ws/install/mav_system_msgs/lib:/home/rostheboss/pico_ws/install/mav_state_machine_msgs/lib:/home/rostheboss/pico_ws/install/mav_planning_msgs/lib:/home/rostheboss/pico_ws/install/error_msg/lib:/home/rostheboss/pico_ws/install/controller_msg/lib:/home/rostheboss/eYRC_26-27_Hola-The-Explorer/Software/workspace/install/hb_description/lib:/home/rostheboss/eYRC_26-27_Hola-The-Explorer/Software/workspace/install/shape_interface/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/rostheboss/pico_ws/build/mav_planning_msgs
+[22.345s] -- Install configuration: ""
+[22.345s] -- Execute custom install script
+[22.345s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/ament_index/resource_index/rosidl_interfaces/mav_planning_msgs
+[22.352s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/point2_d__functions.h
+[22.358s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/point2_d__struct.h
+[22.364s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/point2_d__type_support.h
+[22.372s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/point_cloud_with_pose__functions.h
+[22.378s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/point_cloud_with_pose__struct.h
+[22.384s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/point_cloud_with_pose__type_support.h
+[22.390s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polygon2_d__functions.h
+[22.397s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polygon2_d__struct.h
+[22.403s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polygon2_d__type_support.h
+[22.409s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polygon_with_holes__functions.h
+[22.415s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polygon_with_holes__struct.h
+[22.421s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polygon_with_holes__type_support.h
+[22.427s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polygon_with_holes_stamped__functions.h
+[22.433s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polygon_with_holes_stamped__struct.h
+[22.439s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polygon_with_holes_stamped__type_support.h
+[22.445s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polynomial_segment4_d__functions.h
+[22.451s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polynomial_segment4_d__struct.h
+[22.457s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polynomial_segment4_d__type_support.h
+[22.463s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polynomial_segment__functions.h
+[22.469s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polynomial_segment__struct.h
+[22.476s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polynomial_segment__type_support.h
+[22.483s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polynomial_trajectory4_d__functions.h
+[22.490s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polynomial_trajectory4_d__struct.h
+[22.496s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polynomial_trajectory4_d__type_support.h
+[22.502s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polynomial_trajectory__functions.h
+[22.509s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polynomial_trajectory__struct.h
+[22.515s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polynomial_trajectory__type_support.h
+[22.521s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/point2_d.h
+[22.527s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/point_cloud_with_pose.h
+[22.534s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/polygon2_d.h
+[22.540s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/polygon_with_holes.h
+[22.546s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/polygon_with_holes_stamped.h
+[22.552s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/polynomial_segment.h
+[22.558s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/polynomial_segment4_d.h
+[22.564s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/polynomial_trajectory.h
+[22.571s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/polynomial_trajectory4_d.h
+[22.577s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/rosidl_generator_c__visibility_control.h
+[22.583s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/srv/change_name_service.h
+[22.589s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/srv/detail/change_name_service__functions.h
+[22.595s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/srv/detail/change_name_service__struct.h
+[22.601s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/srv/detail/change_name_service__type_support.h
+[22.607s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/srv/detail/planner_service__functions.h
+[22.613s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/srv/detail/planner_service__struct.h
+[22.620s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/srv/detail/planner_service__type_support.h
+[22.627s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/srv/detail/polygon_service__functions.h
+[22.633s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/srv/detail/polygon_service__struct.h
+[22.639s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/srv/detail/polygon_service__type_support.h
+[22.645s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/srv/planner_service.h
+[22.650s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/srv/polygon_service.h
+[22.657s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/environment/library_path.sh
+[22.663s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/environment/library_path.dsv
+[22.669s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/point2_d__rosidl_typesupport_fastrtps_c.h
+[22.675s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/point_cloud_with_pose__rosidl_typesupport_fastrtps_c.h
+[22.682s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polygon2_d__rosidl_typesupport_fastrtps_c.h
+[22.688s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polygon_with_holes__rosidl_typesupport_fastrtps_c.h
+[22.694s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polygon_with_holes_stamped__rosidl_typesupport_fastrtps_c.h
+[22.700s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polynomial_segment4_d__rosidl_typesupport_fastrtps_c.h
+[22.706s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polynomial_segment__rosidl_typesupport_fastrtps_c.h
+[22.712s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polynomial_trajectory4_d__rosidl_typesupport_fastrtps_c.h
+[22.718s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polynomial_trajectory__rosidl_typesupport_fastrtps_c.h
+[22.724s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[22.732s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/srv/detail/change_name_service__rosidl_typesupport_fastrtps_c.h
+[22.742s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/srv/detail/planner_service__rosidl_typesupport_fastrtps_c.h
+[22.748s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/srv/detail/polygon_service__rosidl_typesupport_fastrtps_c.h
+[22.754s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/point2_d__rosidl_typesupport_introspection_c.h
+[22.759s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/point_cloud_with_pose__rosidl_typesupport_introspection_c.h
+[22.765s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polygon2_d__rosidl_typesupport_introspection_c.h
+[22.775s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polygon_with_holes__rosidl_typesupport_introspection_c.h
+[22.781s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polygon_with_holes_stamped__rosidl_typesupport_introspection_c.h
+[22.787s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polynomial_segment4_d__rosidl_typesupport_introspection_c.h
+[22.793s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polynomial_segment__rosidl_typesupport_introspection_c.h
+[22.799s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polynomial_trajectory4_d__rosidl_typesupport_introspection_c.h
+[22.806s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polynomial_trajectory__rosidl_typesupport_introspection_c.h
+[22.812s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[22.818s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/srv/detail/change_name_service__rosidl_typesupport_introspection_c.h
+[22.824s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/srv/detail/planner_service__rosidl_typesupport_introspection_c.h
+[22.830s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/srv/detail/polygon_service__rosidl_typesupport_introspection_c.h
+[22.836s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/point2_d__builder.hpp
+[22.842s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/point2_d__struct.hpp
+[22.848s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/point2_d__traits.hpp
+[22.855s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/point2_d__type_support.hpp
+[22.860s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/point_cloud_with_pose__builder.hpp
+[22.866s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/point_cloud_with_pose__struct.hpp
+[22.873s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/point_cloud_with_pose__traits.hpp
+[22.879s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/point_cloud_with_pose__type_support.hpp
+[22.885s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polygon2_d__builder.hpp
+[22.891s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polygon2_d__struct.hpp
+[22.898s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polygon2_d__traits.hpp
+[22.904s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polygon2_d__type_support.hpp
+[22.911s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polygon_with_holes__builder.hpp
+[22.917s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polygon_with_holes__struct.hpp
+[22.924s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polygon_with_holes__traits.hpp
+[22.930s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polygon_with_holes__type_support.hpp
+[22.936s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polygon_with_holes_stamped__builder.hpp
+[22.942s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polygon_with_holes_stamped__struct.hpp
+[22.949s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polygon_with_holes_stamped__traits.hpp
+[22.955s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polygon_with_holes_stamped__type_support.hpp
+[22.961s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polynomial_segment4_d__builder.hpp
+[22.966s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polynomial_segment4_d__struct.hpp
+[22.975s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polynomial_segment4_d__traits.hpp
+[22.981s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polynomial_segment4_d__type_support.hpp
+[22.987s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polynomial_segment__builder.hpp
+[22.994s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polynomial_segment__struct.hpp
+[23.000s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polynomial_segment__traits.hpp
+[23.007s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polynomial_segment__type_support.hpp
+[23.013s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polynomial_trajectory4_d__builder.hpp
+[23.019s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polynomial_trajectory4_d__struct.hpp
+[23.026s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polynomial_trajectory4_d__traits.hpp
+[23.032s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polynomial_trajectory4_d__type_support.hpp
+[23.038s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polynomial_trajectory__builder.hpp
+[23.045s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polynomial_trajectory__struct.hpp
+[23.051s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polynomial_trajectory__traits.hpp
+[23.057s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polynomial_trajectory__type_support.hpp
+[23.063s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/point2_d.hpp
+[23.071s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/point_cloud_with_pose.hpp
+[23.078s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/polygon2_d.hpp
+[23.084s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/polygon_with_holes.hpp
+[23.093s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/polygon_with_holes_stamped.hpp
+[23.100s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/polynomial_segment.hpp
+[23.106s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/polynomial_segment4_d.hpp
+[23.112s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/polynomial_trajectory.hpp
+[23.118s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/polynomial_trajectory4_d.hpp
+[23.125s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[23.131s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/srv/change_name_service.hpp
+[23.138s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/srv/detail/change_name_service__builder.hpp
+[23.144s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/srv/detail/change_name_service__struct.hpp
+[23.151s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/srv/detail/change_name_service__traits.hpp
+[23.157s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/srv/detail/change_name_service__type_support.hpp
+[23.163s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/srv/detail/planner_service__builder.hpp
+[23.170s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/srv/detail/planner_service__struct.hpp
+[23.177s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/srv/detail/planner_service__traits.hpp
+[23.184s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/srv/detail/planner_service__type_support.hpp
+[23.190s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/srv/detail/polygon_service__builder.hpp
+[23.196s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/srv/detail/polygon_service__struct.hpp
+[23.204s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/srv/detail/polygon_service__traits.hpp
+[23.210s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/srv/detail/polygon_service__type_support.hpp
+[23.215s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/srv/planner_service.hpp
+[23.222s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/srv/polygon_service.hpp
+[23.228s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/point2_d__rosidl_typesupport_fastrtps_cpp.hpp
+[23.235s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/point_cloud_with_pose__rosidl_typesupport_fastrtps_cpp.hpp
+[23.241s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polygon2_d__rosidl_typesupport_fastrtps_cpp.hpp
+[23.247s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polygon_with_holes__rosidl_typesupport_fastrtps_cpp.hpp
+[23.254s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polygon_with_holes_stamped__rosidl_typesupport_fastrtps_cpp.hpp
+[23.260s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polynomial_segment4_d__rosidl_typesupport_fastrtps_cpp.hpp
+[23.266s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polynomial_segment__rosidl_typesupport_fastrtps_cpp.hpp
+[23.273s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polynomial_trajectory4_d__rosidl_typesupport_fastrtps_cpp.hpp
+[23.280s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polynomial_trajectory__rosidl_typesupport_fastrtps_cpp.hpp
+[23.286s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[23.293s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/srv/detail/change_name_service__rosidl_typesupport_fastrtps_cpp.hpp
+[23.299s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/srv/detail/planner_service__rosidl_typesupport_fastrtps_cpp.hpp
+[23.305s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/srv/detail/polygon_service__rosidl_typesupport_fastrtps_cpp.hpp
+[23.312s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/point2_d__rosidl_typesupport_introspection_cpp.hpp
+[23.318s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/point_cloud_with_pose__rosidl_typesupport_introspection_cpp.hpp
+[23.325s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polygon2_d__rosidl_typesupport_introspection_cpp.hpp
+[23.331s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polygon_with_holes__rosidl_typesupport_introspection_cpp.hpp
+[23.338s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polygon_with_holes_stamped__rosidl_typesupport_introspection_cpp.hpp
+[23.344s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polynomial_segment4_d__rosidl_typesupport_introspection_cpp.hpp
+[23.350s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polynomial_segment__rosidl_typesupport_introspection_cpp.hpp
+[23.357s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polynomial_trajectory4_d__rosidl_typesupport_introspection_cpp.hpp
+[23.363s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/msg/detail/polynomial_trajectory__rosidl_typesupport_introspection_cpp.hpp
+[23.370s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/srv/detail/change_name_service__rosidl_typesupport_introspection_cpp.hpp
+[23.377s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/srv/detail/planner_service__rosidl_typesupport_introspection_cpp.hpp
+[23.384s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/mav_planning_msgs/srv/detail/polygon_service__rosidl_typesupport_introspection_cpp.hpp
+[23.390s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/environment/pythonpath.sh
+[23.397s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/environment/pythonpath.dsv
+[23.403s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/local/lib/python3.10/dist-packages/mav_planning_msgs-3.3.3-py3.10.egg-info/PKG-INFO
+[23.410s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/local/lib/python3.10/dist-packages/mav_planning_msgs-3.3.3-py3.10.egg-info/SOURCES.txt
+[23.416s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/local/lib/python3.10/dist-packages/mav_planning_msgs-3.3.3-py3.10.egg-info/dependency_links.txt
+[23.422s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/local/lib/python3.10/dist-packages/mav_planning_msgs-3.3.3-py3.10.egg-info/top_level.txt
+[23.429s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/local/lib/python3.10/dist-packages/mav_planning_msgs/__init__.py
+[23.435s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/local/lib/python3.10/dist-packages/mav_planning_msgs/_mav_planning_msgs_s.ep.rosidl_typesupport_c.c
+[23.442s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/local/lib/python3.10/dist-packages/mav_planning_msgs/_mav_planning_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[23.447s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/local/lib/python3.10/dist-packages/mav_planning_msgs/_mav_planning_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[23.454s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/local/lib/python3.10/dist-packages/mav_planning_msgs/libmav_planning_msgs__rosidl_generator_py.so
+[23.460s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/local/lib/python3.10/dist-packages/mav_planning_msgs/mav_planning_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[23.466s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/local/lib/python3.10/dist-packages/mav_planning_msgs/mav_planning_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[23.472s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/local/lib/python3.10/dist-packages/mav_planning_msgs/mav_planning_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[23.478s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/local/lib/python3.10/dist-packages/mav_planning_msgs/msg/__init__.py
+[23.485s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/local/lib/python3.10/dist-packages/mav_planning_msgs/msg/_point2_d.py
+[23.491s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/local/lib/python3.10/dist-packages/mav_planning_msgs/msg/_point2_d_s.c
+[23.498s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/local/lib/python3.10/dist-packages/mav_planning_msgs/msg/_point_cloud_with_pose.py
+[23.504s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/local/lib/python3.10/dist-packages/mav_planning_msgs/msg/_point_cloud_with_pose_s.c
+[23.510s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/local/lib/python3.10/dist-packages/mav_planning_msgs/msg/_polygon2_d.py
+[23.516s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/local/lib/python3.10/dist-packages/mav_planning_msgs/msg/_polygon2_d_s.c
+[23.523s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/local/lib/python3.10/dist-packages/mav_planning_msgs/msg/_polygon_with_holes.py
+[23.529s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/local/lib/python3.10/dist-packages/mav_planning_msgs/msg/_polygon_with_holes_s.c
+[23.536s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/local/lib/python3.10/dist-packages/mav_planning_msgs/msg/_polygon_with_holes_stamped.py
+[23.542s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/local/lib/python3.10/dist-packages/mav_planning_msgs/msg/_polygon_with_holes_stamped_s.c
+[23.548s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/local/lib/python3.10/dist-packages/mav_planning_msgs/msg/_polynomial_segment.py
+[23.554s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/local/lib/python3.10/dist-packages/mav_planning_msgs/msg/_polynomial_segment4_d.py
+[23.560s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/local/lib/python3.10/dist-packages/mav_planning_msgs/msg/_polynomial_segment4_d_s.c
+[23.566s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/local/lib/python3.10/dist-packages/mav_planning_msgs/msg/_polynomial_segment_s.c
+[23.572s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/local/lib/python3.10/dist-packages/mav_planning_msgs/msg/_polynomial_trajectory.py
+[23.579s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/local/lib/python3.10/dist-packages/mav_planning_msgs/msg/_polynomial_trajectory4_d.py
+[23.585s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/local/lib/python3.10/dist-packages/mav_planning_msgs/msg/_polynomial_trajectory4_d_s.c
+[23.591s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/local/lib/python3.10/dist-packages/mav_planning_msgs/msg/_polynomial_trajectory_s.c
+[23.596s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/local/lib/python3.10/dist-packages/mav_planning_msgs/srv/__init__.py
+[23.602s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/local/lib/python3.10/dist-packages/mav_planning_msgs/srv/_change_name_service.py
+[23.608s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/local/lib/python3.10/dist-packages/mav_planning_msgs/srv/_change_name_service_s.c
+[23.614s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/local/lib/python3.10/dist-packages/mav_planning_msgs/srv/_planner_service.py
+[23.620s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/local/lib/python3.10/dist-packages/mav_planning_msgs/srv/_planner_service_s.c
+[23.626s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/local/lib/python3.10/dist-packages/mav_planning_msgs/srv/_polygon_service.py
+[23.632s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/local/lib/python3.10/dist-packages/mav_planning_msgs/srv/_polygon_service_s.c
+[23.638s] -- Up-to-date symlink: /home/rostheboss/pico_ws/install/mav_planning_msgs/local/lib/python3.10/dist-packages/mav_planning_msgs/mav_planning_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[23.638s] -- Up-to-date symlink: /home/rostheboss/pico_ws/install/mav_planning_msgs/local/lib/python3.10/dist-packages/mav_planning_msgs/mav_planning_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[23.638s] -- Up-to-date symlink: /home/rostheboss/pico_ws/install/mav_planning_msgs/local/lib/python3.10/dist-packages/mav_planning_msgs/mav_planning_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[23.638s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/rust/Cargo.toml
+[23.644s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/rust/build.rs
+[23.650s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/rust/src/lib.rs
+[23.656s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/rust/src/msg.rs
+[23.662s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/rust/src/msg/rmw.rs
+[23.669s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/rust/src/srv.rs
+[23.675s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/rust/src/srv/rmw.rs
+[23.681s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/msg/Point2D.idl
+[23.687s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/msg/PointCloudWithPose.idl
+[23.694s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/msg/Polygon2D.idl
+[23.700s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/msg/PolygonWithHoles.idl
+[23.706s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/msg/PolygonWithHolesStamped.idl
+[23.712s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/msg/PolynomialSegment.idl
+[23.718s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/msg/PolynomialSegment4D.idl
+[23.724s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/msg/PolynomialTrajectory.idl
+[23.730s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/msg/PolynomialTrajectory4D.idl
+[23.736s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/srv/PlannerService.idl
+[23.742s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/srv/PolygonService.idl
+[23.748s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/srv/ChangeNameService.idl
+[23.754s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/msg/Point2D.msg
+[23.760s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/msg/PointCloudWithPose.msg
+[23.766s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/msg/Polygon2D.msg
+[23.772s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/msg/PolygonWithHoles.msg
+[23.779s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/msg/PolygonWithHolesStamped.msg
+[23.785s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/msg/PolynomialSegment.msg
+[23.792s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/msg/PolynomialSegment4D.msg
+[23.798s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/msg/PolynomialTrajectory.msg
+[23.804s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/msg/PolynomialTrajectory4D.msg
+[23.810s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/srv/PlannerService.srv
+[23.816s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/srv/PlannerService_Request.msg
+[23.822s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/srv/PlannerService_Response.msg
+[23.829s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/srv/PolygonService.srv
+[23.835s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/srv/PolygonService_Request.msg
+[23.841s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/srv/PolygonService_Response.msg
+[23.847s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/srv/ChangeNameService.srv
+[23.854s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/srv/ChangeNameService_Request.msg
+[23.860s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/srv/ChangeNameService_Response.msg
+[23.867s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/ament_index/resource_index/package_run_dependencies/mav_planning_msgs
+[23.873s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/ament_index/resource_index/parent_prefix_path/mav_planning_msgs
+[23.879s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/environment/ament_prefix_path.sh
+[23.886s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/environment/ament_prefix_path.dsv
+[23.892s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/environment/path.sh
+[23.898s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/environment/path.dsv
+[23.905s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/local_setup.bash
+[23.911s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/local_setup.sh
+[23.917s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/local_setup.zsh
+[23.924s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/local_setup.dsv
+[23.930s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/package.dsv
+[23.936s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/ament_index/resource_index/packages/mav_planning_msgs
+[23.943s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/cmake/rosidl_cmake-extras.cmake
+[23.949s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[23.955s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[23.961s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[23.968s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[23.975s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[23.981s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[23.988s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/cmake/rosidl_cmake_aggregate_target-extras.cmake
+[23.994s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/cmake/mav_planning_msgsConfig.cmake
+[24.001s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/cmake/mav_planning_msgsConfig-version.cmake
+[24.007s] -- Symlinking: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/package.xml
+[24.014s] -- Installing: /home/rostheboss/pico_ws/install/mav_planning_msgs/lib/libmav_planning_msgs__rosidl_generator_c.so
+[24.014s] -- Set runtime path of "/home/rostheboss/pico_ws/install/mav_planning_msgs/lib/libmav_planning_msgs__rosidl_generator_c.so" to ""
+[24.014s] -- Installing: /home/rostheboss/pico_ws/install/mav_planning_msgs/lib/libmav_planning_msgs__rosidl_typesupport_fastrtps_c.so
+[24.015s] -- Set runtime path of "/home/rostheboss/pico_ws/install/mav_planning_msgs/lib/libmav_planning_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+[24.015s] -- Installing: /home/rostheboss/pico_ws/install/mav_planning_msgs/lib/libmav_planning_msgs__rosidl_typesupport_introspection_c.so
+[24.015s] -- Set runtime path of "/home/rostheboss/pico_ws/install/mav_planning_msgs/lib/libmav_planning_msgs__rosidl_typesupport_introspection_c.so" to ""
+[24.015s] -- Installing: /home/rostheboss/pico_ws/install/mav_planning_msgs/lib/libmav_planning_msgs__rosidl_typesupport_c.so
+[24.015s] -- Set runtime path of "/home/rostheboss/pico_ws/install/mav_planning_msgs/lib/libmav_planning_msgs__rosidl_typesupport_c.so" to ""
+[24.015s] -- Installing: /home/rostheboss/pico_ws/install/mav_planning_msgs/lib/libmav_planning_msgs__rosidl_typesupport_fastrtps_cpp.so
+[24.016s] -- Set runtime path of "/home/rostheboss/pico_ws/install/mav_planning_msgs/lib/libmav_planning_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+[24.016s] -- Installing: /home/rostheboss/pico_ws/install/mav_planning_msgs/lib/libmav_planning_msgs__rosidl_typesupport_introspection_cpp.so
+[24.017s] -- Set runtime path of "/home/rostheboss/pico_ws/install/mav_planning_msgs/lib/libmav_planning_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+[24.017s] -- Installing: /home/rostheboss/pico_ws/install/mav_planning_msgs/lib/libmav_planning_msgs__rosidl_typesupport_cpp.so
+[24.017s] -- Set runtime path of "/home/rostheboss/pico_ws/install/mav_planning_msgs/lib/libmav_planning_msgs__rosidl_typesupport_cpp.so" to ""
+[24.054s] Listing '/home/rostheboss/pico_ws/install/mav_planning_msgs/local/lib/python3.10/dist-packages/mav_planning_msgs'...
+[24.054s] Compiling '/home/rostheboss/pico_ws/install/mav_planning_msgs/local/lib/python3.10/dist-packages/mav_planning_msgs/__init__.py'...
+[24.054s] Listing '/home/rostheboss/pico_ws/install/mav_planning_msgs/local/lib/python3.10/dist-packages/mav_planning_msgs/msg'...
+[24.054s] Compiling '/home/rostheboss/pico_ws/install/mav_planning_msgs/local/lib/python3.10/dist-packages/mav_planning_msgs/msg/__init__.py'...
+[24.055s] Compiling '/home/rostheboss/pico_ws/install/mav_planning_msgs/local/lib/python3.10/dist-packages/mav_planning_msgs/msg/_point2_d.py'...
+[24.055s] Compiling '/home/rostheboss/pico_ws/install/mav_planning_msgs/local/lib/python3.10/dist-packages/mav_planning_msgs/msg/_point_cloud_with_pose.py'...
+[24.055s] Compiling '/home/rostheboss/pico_ws/install/mav_planning_msgs/local/lib/python3.10/dist-packages/mav_planning_msgs/msg/_polygon2_d.py'...
+[24.055s] Compiling '/home/rostheboss/pico_ws/install/mav_planning_msgs/local/lib/python3.10/dist-packages/mav_planning_msgs/msg/_polygon_with_holes.py'...
+[24.055s] Compiling '/home/rostheboss/pico_ws/install/mav_planning_msgs/local/lib/python3.10/dist-packages/mav_planning_msgs/msg/_polygon_with_holes_stamped.py'...
+[24.055s] Compiling '/home/rostheboss/pico_ws/install/mav_planning_msgs/local/lib/python3.10/dist-packages/mav_planning_msgs/msg/_polynomial_segment.py'...
+[24.055s] Compiling '/home/rostheboss/pico_ws/install/mav_planning_msgs/local/lib/python3.10/dist-packages/mav_planning_msgs/msg/_polynomial_segment4_d.py'...
+[24.055s] Compiling '/home/rostheboss/pico_ws/install/mav_planning_msgs/local/lib/python3.10/dist-packages/mav_planning_msgs/msg/_polynomial_trajectory.py'...
+[24.055s] Compiling '/home/rostheboss/pico_ws/install/mav_planning_msgs/local/lib/python3.10/dist-packages/mav_planning_msgs/msg/_polynomial_trajectory4_d.py'...
+[24.055s] Listing '/home/rostheboss/pico_ws/install/mav_planning_msgs/local/lib/python3.10/dist-packages/mav_planning_msgs/srv'...
+[24.055s] Compiling '/home/rostheboss/pico_ws/install/mav_planning_msgs/local/lib/python3.10/dist-packages/mav_planning_msgs/srv/__init__.py'...
+[24.055s] Compiling '/home/rostheboss/pico_ws/install/mav_planning_msgs/local/lib/python3.10/dist-packages/mav_planning_msgs/srv/_change_name_service.py'...
+[24.055s] Compiling '/home/rostheboss/pico_ws/install/mav_planning_msgs/local/lib/python3.10/dist-packages/mav_planning_msgs/srv/_planner_service.py'...
+[24.055s] Compiling '/home/rostheboss/pico_ws/install/mav_planning_msgs/local/lib/python3.10/dist-packages/mav_planning_msgs/srv/_polygon_service.py'...
+[24.058s] -- Installing: /home/rostheboss/pico_ws/install/mav_planning_msgs/lib/libmav_planning_msgs__rosidl_generator_py.so
+[24.058s] -- Set runtime path of "/home/rostheboss/pico_ws/install/mav_planning_msgs/lib/libmav_planning_msgs__rosidl_generator_py.so" to ""
+[24.058s] -- Up-to-date: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs
+[24.058s] -- Installing: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/eigen_planning_msgs.hpp
+[24.060s] -- Installing: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/conversions.hpp
+[24.060s] -- Installing: /home/rostheboss/pico_ws/install/mav_planning_msgs/include/mav_planning_msgs/conversions_deprecated.hpp
+[24.060s] -- Installing: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/cmake/export_mav_planning_msgs__rosidl_generator_cExport.cmake
+[24.061s] -- Installing: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/cmake/export_mav_planning_msgs__rosidl_generator_cExport-noconfig.cmake
+[24.061s] -- Installing: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/cmake/export_mav_planning_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[24.061s] -- Installing: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/cmake/export_mav_planning_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[24.061s] -- Installing: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/cmake/mav_planning_msgs__rosidl_typesupport_introspection_cExport.cmake
+[24.061s] -- Installing: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/cmake/mav_planning_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[24.061s] -- Installing: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/cmake/mav_planning_msgs__rosidl_typesupport_cExport.cmake
+[24.061s] -- Installing: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/cmake/mav_planning_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[24.061s] -- Installing: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/cmake/export_mav_planning_msgs__rosidl_generator_cppExport.cmake
+[24.061s] -- Installing: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/cmake/export_mav_planning_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[24.062s] -- Installing: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/cmake/export_mav_planning_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[24.062s] -- Installing: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/cmake/mav_planning_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[24.062s] -- Installing: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/cmake/mav_planning_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[24.062s] -- Installing: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/cmake/mav_planning_msgs__rosidl_typesupport_cppExport.cmake
+[24.062s] -- Installing: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/cmake/mav_planning_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[24.062s] -- Installing: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/cmake/export_mav_planning_msgs__rosidl_generator_pyExport.cmake
+[24.062s] -- Installing: /home/rostheboss/pico_ws/install/mav_planning_msgs/share/mav_planning_msgs/cmake/export_mav_planning_msgs__rosidl_generator_pyExport-noconfig.cmake
+[24.063s] Invoked command in '/home/rostheboss/pico_ws/build/mav_planning_msgs' returned '0': CMAKE_PREFIX_PATH=/home/rostheboss/pico_ws/install/mav_msgs:/home/rostheboss/pico_ws/install/whycode:/home/rostheboss/pico_ws/install/swift_pico:/home/rostheboss/pico_ws/install/waypoint_navigation:/home/rostheboss/pico_ws/install/whycode_interfaces:/home/rostheboss/pico_ws/install/swift_pico_description:/home/rostheboss/pico_ws/install/rotors_swift_interface:/home/rostheboss/pico_ws/install/swift_msgs:/home/rostheboss/pico_ws/install/rotors_swift_gazebo:/home/rostheboss/pico_ws/install/rotors_swift_description:/home/rostheboss/pico_ws/install/rotors_control:/home/rostheboss/pico_ws/install/pid_tune:/home/rostheboss/pico_ws/install/mav_comm:/home/rostheboss/pico_ws/install/mav_system_msgs:/home/rostheboss/pico_ws/install/mav_state_machine_msgs:/home/rostheboss/pico_ws/install/mav_planning_msgs:/home/rostheboss/pico_ws/install/error_msg:/home/rostheboss/pico_ws/install/controller_msg:/home/rostheboss/slambot/install/slambot:/home/rostheboss/eYRC_26-27_Hola-The-Explorer/Software/workspace/install/task_1c:/home/rostheboss/eYRC_26-27_Hola-The-Explorer/Software/workspace/install/task_1b:/home/rostheboss/eYRC_26-27_Hola-The-Explorer/Software/workspace/install/hb_description:/home/rostheboss/eYRC_26-27_Hola-The-Explorer/Software/workspace/install/task_1a:/home/rostheboss/eYRC_26-27_Hola-The-Explorer/Software/workspace/install/shape_interface:/opt/ros/humble LD_LIBRARY_PATH=/home/rostheboss/pico_ws/install/mav_msgs/lib:/home/rostheboss/mujoco_env/lib/python3.10/site-packages/mujoco:/home/rostheboss/mujoco_env/lib/python3.10/site-packages/mujoco:/home/rostheboss/pico_ws/install/waypoint_navigation/lib:/home/rostheboss/pico_ws/install/whycode_interfaces/lib:/home/rostheboss/pico_ws/install/swift_msgs/lib:/home/rostheboss/pico_ws/install/rotors_control/lib:/home/rostheboss/pico_ws/install/mav_system_msgs/lib:/home/rostheboss/pico_ws/install/mav_state_machine_msgs/lib:/home/rostheboss/pico_ws/install/mav_planning_msgs/lib:/home/rostheboss/pico_ws/install/error_msg/lib:/home/rostheboss/pico_ws/install/controller_msg/lib:/home/rostheboss/eYRC_26-27_Hola-The-Explorer/Software/workspace/install/hb_description/lib:/home/rostheboss/eYRC_26-27_Hola-The-Explorer/Software/workspace/install/shape_interface/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/rostheboss/pico_ws/build/mav_planning_msgs

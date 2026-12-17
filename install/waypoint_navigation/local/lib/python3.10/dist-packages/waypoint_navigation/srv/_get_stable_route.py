@@ -1,0 +1,1 @@
+/home/rostheboss/pico_ws/build/waypoint_navigation/rosidl_generator_py/waypoint_navigation/srv/_get_stable_route.py

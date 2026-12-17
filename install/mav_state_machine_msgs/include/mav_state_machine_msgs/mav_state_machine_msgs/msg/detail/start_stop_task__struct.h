@@ -1,0 +1,1 @@
+/home/rostheboss/pico_ws/build/mav_state_machine_msgs/rosidl_generator_c/mav_state_machine_msgs/msg/detail/start_stop_task__struct.h

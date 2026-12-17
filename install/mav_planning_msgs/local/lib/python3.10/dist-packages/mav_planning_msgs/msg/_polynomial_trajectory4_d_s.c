@@ -1,0 +1,1 @@
+/home/rostheboss/pico_ws/build/mav_planning_msgs/rosidl_generator_py/mav_planning_msgs/msg/_polynomial_trajectory4_d_s.c

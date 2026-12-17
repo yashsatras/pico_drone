@@ -1,0 +1,1 @@
+/home/rostheboss/pico_ws/build/mav_planning_msgs/rosidl_generator_cpp/mav_planning_msgs/msg/detail/polynomial_trajectory4_d__struct.hpp

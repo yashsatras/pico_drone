@@ -1,0 +1,1 @@
+/home/rostheboss/pico_ws/build/whycode_interfaces/rosidl_generator_c/whycode_interfaces/srv/set_coords.h

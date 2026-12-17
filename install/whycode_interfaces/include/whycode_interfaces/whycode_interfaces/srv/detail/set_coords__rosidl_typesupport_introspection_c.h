@@ -1,0 +1,1 @@
+/home/rostheboss/pico_ws/build/whycode_interfaces/rosidl_typesupport_introspection_c/whycode_interfaces/srv/detail/set_coords__rosidl_typesupport_introspection_c.h

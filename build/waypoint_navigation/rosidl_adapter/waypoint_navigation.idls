@@ -1,0 +1,3 @@
+/home/rostheboss/pico_ws/build/waypoint_navigation/rosidl_adapter/waypoint_navigation:action/NavToWaypoint.idl
+/home/rostheboss/pico_ws/build/waypoint_navigation/rosidl_adapter/waypoint_navigation:srv/GetWaypoints.idl
+/home/rostheboss/pico_ws/build/waypoint_navigation/rosidl_adapter/waypoint_navigation:srv/GetStableRoute.idl

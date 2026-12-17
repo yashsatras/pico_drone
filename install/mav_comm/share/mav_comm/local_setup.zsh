@@ -1,0 +1,1 @@
+/home/rostheboss/pico_ws/build/mav_comm/ament_cmake_environment_hooks/local_setup.zsh

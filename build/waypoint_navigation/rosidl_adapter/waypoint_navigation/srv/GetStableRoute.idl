@@ -1,0 +1,25 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from waypoint_navigation/srv/GetStableRoute.srv
+// generated code does not contain a copyright notice
+
+#include "geometry_msgs/msg/Pose.idl"
+#include "geometry_msgs/msg/PoseArray.idl"
+
+module waypoint_navigation {
+  module srv {
+    @verbatim (language="comment", text=
+      "Request  (pico_client -> waypoint_service): where the drone is at the Switch")
+    struct GetStableRoute_Request {
+      geometry_msgs::msg::Pose current_pose;
+    };
+    @verbatim (language="comment", text=
+      "Response (waypoint_service -> pico_client): the stable route, in flight order, ending at F6." "\n"
+      "Same layout as GetWaypoints: a via point has a marker id that starts with \"via_\"," "\n"
+      "a survivor / F6 has its square name (e.g. \"B2\", \"F6\").")
+    struct GetStableRoute_Response {
+      geometry_msgs::msg::PoseArray waypoints;
+
+      sequence<string> marker_ids;
+    };
+  };
+};

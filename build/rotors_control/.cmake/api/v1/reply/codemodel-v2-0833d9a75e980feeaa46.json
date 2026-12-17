@@ -1,0 +1,88 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-977db088e0ec6e765973.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "rotors_control",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "roll_pitch_yawrate_thrust_controller::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-roll_pitch_yawrate_thrust_controller-a4b047ab7e4d9129984b.json",
+					"name" : "roll_pitch_yawrate_thrust_controller",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "roll_pitch_yawrate_thrust_controller_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-roll_pitch_yawrate_thrust_controller_node-7c4fad08471ed944d420.json",
+					"name" : "roll_pitch_yawrate_thrust_controller_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rotors_control_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rotors_control_uninstall-8c92977d6b444e5b149f.json",
+					"name" : "rotors_control_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-b2bbb5e261b78252560f.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/rostheboss/pico_ws/build/rotors_control",
+		"source" : "/home/rostheboss/pico_ws/src/rotors_simulator/rotors_control"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}
