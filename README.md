@@ -1,8 +1,16 @@
-# 🚁 Pico Drone | ROS 2 Simulation & Autonomous Waypoint Navigation
+<h1 align="center">🚁 Pico Drone | ROS 2 Simulation & Autonomous Waypoint Navigation</h1>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/ROS_2-Robotics-22314E?logo=ros&logoColor=white](https://img.shields.io/badge/ROS_2-Robotics-22314E?logo=ros\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white](https://img.shields.io/badge/Python-3.x-blue?logo=python\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Project-Pico_Drone-success](https://img.shields.io/badge/Project-Pico_Drone-success)" />   \<img src="[https://img.shields.io/badge/Status-Development-orange](https://img.shields.io/badge/Status-Development-orange)" /> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/ROS_2-Robotics-22314E?logo=ros&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Project-Pico_Drone-success" />
+  <img src="https://img.shields.io/badge/Status-Development-orange" />
+</p>
 
-\<p align="center">   \<b>A ROS 2-based drone simulation project focused on waypoint navigation, communication between Python nodes, and autonomous drone control.\</b> \</p>
+<p align="center">
+  <b>A ROS 2-based drone simulation project focused on waypoint navigation,
+  communication between Python nodes, and autonomous drone control.</b>
+</p>
 
 ---
 
